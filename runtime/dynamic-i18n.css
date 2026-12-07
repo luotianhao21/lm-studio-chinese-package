@@ -1,0 +1,91 @@
+#zh-dyn-root {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 2147483000;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+#zh-dyn-toggle {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background: #2563eb;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
+}
+
+#zh-dyn-toggle:hover { background: #1d4ed8; }
+
+.zh-dyn-panel {
+  position: absolute;
+  right: 0;
+  bottom: 46px;
+  width: 300px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #18181b;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.5);
+}
+
+.zh-dyn-title { font-size: 13px; font-weight: 700; margin-bottom: 2px; }
+.zh-dyn-sub { font-size: 10px; opacity: 0.55; margin-bottom: 8px; }
+
+.zh-dyn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 6px 0;
+}
+
+.zh-dyn-row > span { flex: none; opacity: 0.75; }
+.zh-dyn-row > input[type="text"],
+.zh-dyn-row > input[type="password"],
+.zh-dyn-row > select {
+  flex: 1;
+  min-width: 0;
+  height: 24px;
+  padding: 2px 6px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #27272a;
+  color: #f4f4f5;
+  font-size: 11px;
+}
+
+.zh-dyn-actions { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 9px; }
+
+.zh-dyn-actions button {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: #27272a;
+  color: #e4e4e7;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.zh-dyn-actions button:hover { background: #3f3f46; }
+
+.zh-dyn-status {
+  margin-top: 8px;
+  font-size: 10px;
+  line-height: 1.4;
+  opacity: 0.75;
+  word-break: break-word;
+}
+
+.zh-dyn-status[data-kind="ok"] { color: #86efac; opacity: 1; }
+.zh-dyn-status[data-kind="busy"] { color: #93c5fd; opacity: 1; }
+.zh-dyn-status[data-kind="warn"] { color: #fbbf24; opacity: 1; }
+
+/* Keep translated blocks visually stable. */
+[data-zh-done="1"] { text-rendering: optimizeLegibility; }

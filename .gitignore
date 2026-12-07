@@ -1,0 +1,17 @@
+# Local-only / proprietary artifacts
+backup/
+work/corpus/originals/
+work/reference-app/
+work/testapp/
+work/i18n/
+*.zip
+*.7z
+
+# Runtime caches
+Code Cache/
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Keep release screenshots under verify/ if needed; ignore local scans
+verify/deep/

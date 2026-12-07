@@ -1,0 +1,11 @@
+{
+  "Server Port": "服务器端口",
+  "Require Authentication": "要求身份验证",
+  "Active API Keys:": "活动 API 密钥：",
+  "Manage Tokens": "管理令牌",
+  "Allow per-request MCPs": "允许按请求使用 MCP",
+  "Allow calling servers from mcp.json": "允许调用 mcp.json 中的服务器",
+  "Load Model": "加载模型",
+  "Deny": "拒绝",
+  "Allow": "允许"
+}

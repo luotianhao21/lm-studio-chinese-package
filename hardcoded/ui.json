@@ -1,0 +1,6633 @@
+{
+  "generatedAt": "2026-12-07T14:28:58.843Z",
+  "entries": [
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Chat",
+      "zh": "对话",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Model Server",
+      "zh": "模型服务器",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Library",
+      "zh": "资源库",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Model Search",
+      "zh": "模型搜索",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Model Search",
+      "zh": "模型搜索",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "New chat",
+      "zh": "新建对话",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Welcome",
+      "zh": "欢迎",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Lmmy the space invader",
+      "zh": "Lmmy 太空入侵者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Downloads",
+      "zh": "下载",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Downloads",
+      "zh": "下载",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "children",
+      "en": "Downloads",
+      "zh": "下载",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Sidebar options",
+      "zh": "侧边栏选项",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Clear search",
+      "zh": "清除搜索",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "App Settings",
+      "zh": "应用设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "text",
+      "en": "App Settings",
+      "zh": "应用设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "App Settings",
+      "zh": "应用设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Split view",
+      "zh": "分屏视图",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Settings",
+      "zh": "设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Settings",
+      "zh": "设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Settings",
+      "zh": "设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Settings",
+      "zh": "设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "General",
+      "zh": "通用",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "General",
+      "zh": "通用",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "General",
+      "zh": "通用",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "General",
+      "zh": "通用",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Appearance",
+      "zh": "外观",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Appearance",
+      "zh": "外观",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Appearance",
+      "zh": "外观",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Appearance",
+      "zh": "外观",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Developer",
+      "zh": "开发者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Developer",
+      "zh": "开发者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Developer",
+      "zh": "开发者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Developer",
+      "zh": "开发者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Developer",
+      "zh": "开发者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Model Defaults",
+      "zh": "模型默认值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Model Defaults",
+      "zh": "模型默认值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Model Defaults",
+      "zh": "模型默认值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Model Defaults",
+      "zh": "模型默认值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Integrations",
+      "zh": "集成",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Integrations",
+      "zh": "集成",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Integrations",
+      "zh": "集成",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Integrations",
+      "zh": "集成",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "System",
+      "zh": "系统",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "System",
+      "zh": "系统",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Runtime",
+      "zh": "运行时",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Runtime",
+      "zh": "运行时",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Runtime",
+      "zh": "运行时",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Runtime",
+      "zh": "运行时",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Hardware",
+      "zh": "硬件",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Hardware",
+      "zh": "硬件",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Hardware",
+      "zh": "硬件",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Hardware",
+      "zh": "硬件",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Account",
+      "zh": "账户",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Signed out",
+      "zh": "已退出登录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Signed out",
+      "zh": "已退出登录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Installed",
+      "zh": "已安装",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Installed",
+      "zh": "已安装",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Installed",
+      "zh": "已安装",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Installed",
+      "zh": "已安装",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Updates channel",
+      "zh": "更新通道",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Updates channel",
+      "zh": "更新通道",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "User Interface",
+      "zh": "用户界面",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "User Interface",
+      "zh": "用户界面",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "简体中文 (Beta)",
+      "zh": "简体中文（Beta）",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "简体中文 (Beta)",
+      "zh": "简体中文（Beta）",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "General Settings",
+      "zh": "通用设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "General Settings",
+      "zh": "通用设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Open downloads pane when starting a new model download",
+      "zh": "开始新模型下载时打开下载面板",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Open downloads pane when starting a new model download",
+      "zh": "开始新模型下载时打开下载面板",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Always open full model loader panel",
+      "zh": "始终打开完整模型加载器面板",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Always open full model loader panel",
+      "zh": "始终打开完整模型加载器面板",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Skip the quick picker and open the full model loader instead.",
+      "zh": "跳过快速选择器，打开完整模型加载器。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Skip the quick picker and open the full model loader instead.",
+      "zh": "跳过快速选择器，打开完整模型加载器。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Skip the quick picker and open the full model loader instead.",
+      "zh": "跳过快速选择器，打开完整模型加载器。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Skip the quick picker and open the full model loader instead.",
+      "zh": "跳过快速选择器，打开完整模型加载器。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Route Hugging Face downloads through LM Studio’s proxy for improved reliability and compatibility.",
+      "zh": "通过 LM Studio 代理中转 Hugging Face 下载，提升可靠性与兼容性。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Route Hugging Face downloads through LM Studio’s proxy for improved reliability and compatibility.",
+      "zh": "通过 LM Studio 代理中转 Hugging Face 下载，提升可靠性与兼容性。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Route Hugging Face downloads through LM Studio’s proxy for improved reliability and compatibility.",
+      "zh": "通过 LM Studio 代理中转 Hugging Face 下载，提升可靠性与兼容性。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Route Hugging Face downloads through LM Studio’s proxy for improved reliability and compatibility.",
+      "zh": "通过 LM Studio 代理中转 Hugging Face 下载，提升可靠性与兼容性。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Preset confirmation",
+      "zh": "预设确认",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Preset confirmation",
+      "zh": "预设确认",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Display a confirmation dialog before saving new fields to the preset.",
+      "zh": "保存新字段到预设前显示确认对话框。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Display a confirmation dialog before saving new fields to the preset.",
+      "zh": "保存新字段到预设前显示确认对话框。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Display a confirmation dialog before saving new fields to the preset.",
+      "zh": "保存新字段到预设前显示确认对话框。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Display a confirmation dialog before saving new fields to the preset.",
+      "zh": "保存新字段到预设前显示确认对话框。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Models Directory",
+      "zh": "模型目录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Models Directory",
+      "zh": "模型目录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Model downloads and indexing location",
+      "zh": "模型下载与索引位置",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Model downloads and indexing location",
+      "zh": "模型下载与索引位置",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "App Info",
+      "zh": "应用信息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "App Info",
+      "zh": "应用信息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Open app logs",
+      "zh": "打开应用日志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Open app logs",
+      "zh": "打开应用日志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Open",
+      "zh": "打开",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Open",
+      "zh": "打开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "App home directory",
+      "zh": "应用主目录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "App home directory",
+      "zh": "应用主目录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Report bug or send feedback",
+      "zh": "报告问题或发送反馈",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Report bug or send feedback",
+      "zh": "报告问题或发送反馈",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Open in browser ↗",
+      "zh": "在浏览器中打开 ↗",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Open in browser ↗",
+      "zh": "在浏览器中打开 ↗",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Made by Element Labs Inc in New York",
+      "zh": "由 Element Labs Inc（纽约）打造",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Made by Element Labs Inc in New York",
+      "zh": "由 Element Labs Inc（纽约）打造",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Models directory options",
+      "zh": "模型目录选项",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "tooltip",
+      "en": "Models directory options",
+      "zh": "模型目录选项",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Copy",
+      "zh": "复制",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Copy",
+      "zh": "复制",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Hello!",
+      "zh": "你好！",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Hello!",
+      "zh": "你好！",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "This is LMmy",
+      "zh": "这是 LMmy",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "This is LMmy",
+      "zh": "这是 LMmy",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Chat Settings",
+      "zh": "对话设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Chat Settings",
+      "zh": "对话设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Chat Settings",
+      "zh": "对话设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Theme",
+      "zh": "主题",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Theme",
+      "zh": "主题",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "My Models",
+      "zh": "我的模型",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "My Models",
+      "zh": "我的模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "My Models",
+      "zh": "我的模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Select a model to view details",
+      "zh": "选择一个模型以查看详情",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Format",
+      "zh": "格式",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Format",
+      "zh": "格式",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Format",
+      "zh": "格式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Staff picks",
+      "zh": "精选推荐",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Last updated:",
+      "zh": "最后更新：",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Staff Pick",
+      "zh": "精选推荐",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Params",
+      "zh": "参数",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Arch",
+      "zh": "架构",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Domain",
+      "zh": "领域",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Text Embedding",
+      "zh": "文本嵌入",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Text Embedding",
+      "zh": "文本嵌入",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "You, soon",
+      "zh": "你，即将上线",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Quickstart",
+      "zh": "快速上手",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "OpenAI Compatibility",
+      "zh": "OpenAI 兼容性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Anthropic Compatibility",
+      "zh": "Anthropic 兼容性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Jev Compatibility",
+      "zh": "Jev 兼容性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Status:",
+      "zh": "状态：",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Server not running",
+      "zh": "服务器未运行",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Load Model",
+      "zh": "加载模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Load Model",
+      "zh": "加载模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Loaded Models",
+      "zh": "已加载模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Use LM Studio from other apps or from your code.",
+      "zh": "从其他应用或你的代码中使用 LM Studio。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Server Logs",
+      "zh": "服务器日志",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Your Models",
+      "zh": "你的模型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Size",
+      "zh": "大小",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Size",
+      "zh": "大小",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Downloaded",
+      "zh": "已下载",
+      "expectedCount": 5,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Downloaded",
+      "zh": "已下载",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "More options",
+      "zh": "更多选项",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Clear logs",
+      "zh": "清除日志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Open in new window",
+      "zh": "在新窗口打开",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Open in new window",
+      "zh": "在新窗口打开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Search",
+      "zh": "搜索",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "placeholder",
+      "en": "Search",
+      "zh": "搜索",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Capabilities",
+      "zh": "能力",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Capabilities",
+      "zh": "能力",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Download Options",
+      "zh": "下载选项",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Loading options...",
+      "zh": "正在加载选项...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Resolving model details",
+      "zh": "正在获取模型详情",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Vision",
+      "zh": "视觉",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Reasoning",
+      "zh": "推理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Reasoning",
+      "zh": "推理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Reasoning",
+      "zh": "推理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Use your local models, remotely.",
+      "zh": "远程使用你的本地模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Load models on remote machines and use them as if they are local.",
+      "zh": "在远程机器上加载模型，像本地模型一样使用。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "End-to-end encrypted. Works for local devices, LLM rigs, or cloud VMs.",
+      "zh": "端到端加密。适用于本地设备、LLM 主机或云虚拟机。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Learn how it works",
+      "zh": "了解工作原理",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Why do I need to log in?",
+      "zh": "为什么需要登录？",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Done",
+      "zh": "完成",
+      "expectedCount": 9,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Done",
+      "zh": "完成",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Reset",
+      "zh": "重置",
+      "expectedCount": 8,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Reset",
+      "zh": "重置",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "tooltip",
+      "en": "Reset",
+      "zh": "重置",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Reset",
+      "zh": "重置",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Cancel",
+      "zh": "取消",
+      "expectedCount": 19,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "cancelText",
+      "en": "Cancel",
+      "zh": "取消",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Cancel",
+      "zh": "取消",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Cancel",
+      "zh": "取消",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "tooltip",
+      "en": "Cancel",
+      "zh": "取消",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Close",
+      "zh": "关闭",
+      "expectedCount": 14,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Close",
+      "zh": "关闭",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "children",
+      "en": "Close",
+      "zh": "关闭",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Error",
+      "zh": "错误",
+      "expectedCount": 3,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Error",
+      "zh": "错误",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Keyboard Shortcut",
+      "zh": "键盘快捷键",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Keyboard Shortcut",
+      "zh": "键盘快捷键",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Keyboard Shortcut",
+      "zh": "键盘快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Keyboard Shortcut",
+      "zh": "键盘快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Retry",
+      "zh": "重试",
+      "expectedCount": 5,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Retry",
+      "zh": "重试",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Retry",
+      "zh": "重试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "children",
+      "en": "Retry",
+      "zh": "重试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "tooltip",
+      "en": "Retry",
+      "zh": "重试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Set up hands-free transcription on macOS.",
+      "zh": "在 macOS 上设置免手动转写。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Set up hands-free transcription on macOS.",
+      "zh": "在 macOS 上设置免手动转写。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Set up hands-free transcription on macOS.",
+      "zh": "在 macOS 上设置免手动转写。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Set up hands-free transcription on macOS.",
+      "zh": "在 macOS 上设置免手动转写。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "message",
+      "en": "Unsupported key. Try letters, numbers, arrows, Enter, or F-keys.",
+      "zh": "不支持的按键。请尝试字母、数字、方向键、回车或 F 键。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "message",
+      "en": "Unsupported key. Try letters, numbers, arrows, Enter, or F-keys.",
+      "zh": "不支持的按键。请尝试字母、数字、方向键、回车或 F 键。",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Update available",
+      "zh": "有可用更新",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Update available",
+      "zh": "有可用更新",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "chipLabel",
+      "en": "Update available",
+      "zh": "有可用更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": " All tools in plugin",
+      "zh": " 插件中的所有工具",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": " All tools in plugin",
+      "zh": " 插件中的所有工具",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "(unavailable)",
+      "zh": "（不可用）",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "(unavailable)",
+      "zh": "（不可用）",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "All types",
+      "zh": "全部类型",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "All types",
+      "zh": "全部类型",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Allow at most one unsaved new chat tab at a time",
+      "zh": "同时最多允许一个未保存的新对话标签",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Allow at most one unsaved new chat tab at a time",
+      "zh": "同时最多允许一个未保存的新对话标签",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Allow at most one unsaved new chat tab at a time",
+      "zh": "同时最多允许一个未保存的新对话标签",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Allow at most one unsaved new chat tab at a time",
+      "zh": "同时最多允许一个未保存的新对话标签",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Allow only one new empty chat",
+      "zh": "只允许一个新的空对话",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Allow only one new empty chat",
+      "zh": "只允许一个新的空对话",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Alphabetical",
+      "zh": "按字母顺序",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Alphabetical",
+      "zh": "按字母顺序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Alphabetical",
+      "zh": "按字母顺序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Always show",
+      "zh": "始终显示",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Always show",
+      "zh": "始终显示",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "API Prediction History Eviction",
+      "zh": "API 预测历史清理",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "API Prediction History Eviction",
+      "zh": "API 预测历史清理",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Architecture",
+      "zh": "架构",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Architecture",
+      "zh": "架构",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Asc",
+      "zh": "升序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Asc",
+      "zh": "升序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Auto",
+      "zh": "自动",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "displayName",
+      "en": "Auto",
+      "zh": "自动",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "displayName",
+      "en": "Auto",
+      "zh": "自动",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Auto",
+      "zh": "自动",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Auto",
+      "zh": "自动",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Automatically evict stored predictions.",
+      "zh": "自动清理已存储的预测。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Automatically evict stored predictions.",
+      "zh": "自动清理已存储的预测。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Automatically evict stored predictions.",
+      "zh": "自动清理已存储的预测。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Automatically evict stored predictions.",
+      "zh": "自动清理已存储的预测。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Back to manage versions",
+      "zh": "返回版本管理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "tooltip",
+      "en": "Back to manage versions",
+      "zh": "返回版本管理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Best approximation. May differ from other monitors",
+      "zh": "最佳估算。可能与其他监视器不同",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Best approximation. May differ from other monitors",
+      "zh": "最佳估算。可能与其他监视器不同",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Block",
+      "zh": "块状",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Block",
+      "zh": "块状",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Bubble",
+      "zh": "气泡",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Bubble",
+      "zh": "气泡",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "But the rest did.",
+      "zh": "其余文件已迁移。",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "But the rest did.",
+      "zh": "其余文件已迁移。",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Bypass Memory Load Warnings",
+      "zh": "绕过内存加载警告",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Bypass Memory Load Warnings",
+      "zh": "绕过内存加载警告",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Bypass system checks to force-load models even when resources are insufficient.",
+      "zh": "绕过系统检查，资源不足时也强制加载模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Bypass system checks to force-load models even when resources are insufficient.",
+      "zh": "绕过系统检查，资源不足时也强制加载模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Bypass system checks to force-load models even when resources are insufficient.",
+      "zh": "绕过系统检查，资源不足时也强制加载模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Bypass system checks to force-load models even when resources are insufficient.",
+      "zh": "绕过系统检查，资源不足时也强制加载模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "description",
+      "en": "Capture ideas quickly and drop them straight into input mode.",
+      "zh": "快速捕捉想法，直接进入输入模式。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "description",
+      "en": "Capture ideas quickly and drop them straight into input mode.",
+      "zh": "快速捕捉想法，直接进入输入模式。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Capture shortcut",
+      "zh": "捕获快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Capture shortcut",
+      "zh": "捕获快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Chat messages style",
+      "zh": "对话消息样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Chat messages style",
+      "zh": "对话消息样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Chat Style",
+      "zh": "对话样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Chat Style",
+      "zh": "对话样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Check for updates",
+      "zh": "检查更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Check for updates",
+      "zh": "检查更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Checking Accessibility access",
+      "zh": "正在检查辅助功能权限",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Checking Accessibility access",
+      "zh": "正在检查辅助功能权限",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Clear",
+      "zh": "清除",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Clear",
+      "zh": "清除",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "label",
+      "en": "Clear",
+      "zh": "清除",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Clear",
+      "zh": "清除",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Clear Filters",
+      "zh": "清除筛选",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Clear Filters",
+      "zh": "清除筛选",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Compatible only",
+      "zh": "仅显示兼容",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Compatible only",
+      "zh": "仅显示兼容",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Compute Device",
+      "zh": "计算设备",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Compute Device",
+      "zh": "计算设备",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Continue without Committing",
+      "zh": "不提交继续",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Continue without Committing",
+      "zh": "不提交继续",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Controls the log level of supported runtime engines. Applies after loading or reloading a model.",
+      "zh": "控制受支持运行时引擎的日志级别。加载或重新加载模型后生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Controls the log level of supported runtime engines. Applies after loading or reloading a model.",
+      "zh": "控制受支持运行时引擎的日志级别。加载或重新加载模型后生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Controls the log level of supported runtime engines. Applies after loading or reloading a model.",
+      "zh": "控制受支持运行时引擎的日志级别。加载或重新加载模型后生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Controls the log level of supported runtime engines. Applies after loading or reloading a model.",
+      "zh": "控制受支持运行时引擎的日志级别。加载或重新加载模型后生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Copy Info",
+      "zh": "复制信息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Copy Info",
+      "zh": "复制信息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Create a secure and encrypted connection between your LM Studio devices",
+      "zh": "在你的 LM Studio 设备之间建立安全加密的连接",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Create a secure and encrypted connection between your LM Studio devices",
+      "zh": "在你的 LM Studio 设备之间建立安全加密的连接",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Create a secure and encrypted connection between your LM Studio devices",
+      "zh": "在你的 LM Studio 设备之间建立安全加密的连接",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Create a secure and encrypted connection between your LM Studio devices",
+      "zh": "在你的 LM Studio 设备之间建立安全加密的连接",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Create an account to publish projects and join organizations.",
+      "zh": "创建账号以发布项目、加入组织。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Create an account to publish projects and join organizations.",
+      "zh": "创建账号以发布项目、加入组织。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Create and publish a new preset based on your local changes",
+      "zh": "基于本地更改创建并发布新预设",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Create and publish a new preset based on your local changes",
+      "zh": "基于本地更改创建并发布新预设",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Current shortcut",
+      "zh": "当前快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Current shortcut",
+      "zh": "当前快捷键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Custom value",
+      "zh": "自定义值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "label",
+      "en": "Custom value",
+      "zh": "自定义值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Date created",
+      "zh": "创建日期",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Date created",
+      "zh": "创建日期",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Date created",
+      "zh": "创建日期",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Date updated",
+      "zh": "更新日期",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Date updated",
+      "zh": "更新日期",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Date updated",
+      "zh": "更新日期",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Debug",
+      "zh": "调试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Debug",
+      "zh": "调试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Debug",
+      "zh": "调试",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Default Context Length",
+      "zh": "默认上下文长度",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Default Context Length",
+      "zh": "默认上下文长度",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Default Context Length",
+      "zh": "默认上下文长度",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Default Context Length",
+      "zh": "默认上下文长度",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Desc",
+      "zh": "降序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Desc",
+      "zh": "降序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Developer mode",
+      "zh": "开发者模式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Developer mode",
+      "zh": "开发者模式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Developer Mode",
+      "zh": "开发者模式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Developer Mode",
+      "zh": "开发者模式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Device identifier",
+      "zh": "设备标识符",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Device identifier",
+      "zh": "设备标识符",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Device name",
+      "zh": "设备名称",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Device name",
+      "zh": "设备名称",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Do not downscale images",
+      "zh": "不缩放图片",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Do not downscale images",
+      "zh": "不缩放图片",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Do not show this message again",
+      "zh": "不再显示此消息",
+      "expectedCount": 2,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Do not show this message again",
+      "zh": "不再显示此消息",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Download from Hub and overwrite local changes",
+      "zh": "从 Hub 下载并覆盖本地更改",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Download from Hub and overwrite local changes",
+      "zh": "从 Hub 下载并覆盖本地更改",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Downloadable version details",
+      "zh": "可下载版本详情",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Downloadable version details",
+      "zh": "可下载版本详情",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Downscale images based on the model's preferred maximum dimensions",
+      "zh": "按模型偏好的最大尺寸缩放图片",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Downscale images based on the model's preferred maximum dimensions",
+      "zh": "按模型偏好的最大尺寸缩放图片",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Edit Settings as JSON",
+      "zh": "以 JSON 编辑设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "label",
+      "en": "Edit Settings as JSON",
+      "zh": "以 JSON 编辑设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "label",
+      "en": "Edit Settings as JSON",
+      "zh": "以 JSON 编辑设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Enable LM Link",
+      "zh": "启用 LM Link",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Enable LM Link",
+      "zh": "启用 LM Link",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Enable LM Link",
+      "zh": "启用 LM Link",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Engines",
+      "zh": "引擎",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Engines",
+      "zh": "引擎",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Engines",
+      "zh": "引擎",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Engines",
+      "zh": "引擎",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Engines & Frameworks",
+      "zh": "引擎与框架",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Engines & Frameworks",
+      "zh": "引擎与框架",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Ensure at most 1 model is loaded via JIT at any given time (unloads previous model)",
+      "zh": "确保任一时刻 JIT 最多加载 1 个模型（会卸载上一个模型）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Ensure at most 1 model is loaded via JIT at any given time (unloads previous model)",
+      "zh": "确保任一时刻 JIT 最多加载 1 个模型（会卸载上一个模型）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Ensure at most 1 model is loaded via JIT at any given time (unloads previous model)",
+      "zh": "确保任一时刻 JIT 最多加载 1 个模型（会卸载上一个模型）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Ensure at most 1 model is loaded via JIT at any given time (unloads previous model)",
+      "zh": "确保任一时刻 JIT 最多加载 1 个模型（会卸载上一个模型）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Evict after N days",
+      "zh": "N 天后清理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Evict after N days",
+      "zh": "N 天后清理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Experimental",
+      "zh": "实验性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "children",
+      "en": "Experimental",
+      "zh": "实验性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Experimental",
+      "zh": "实验性",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Experimental Settings",
+      "zh": "实验性设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Experimental Settings",
+      "zh": "实验性设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Finalizing...",
+      "zh": "正在完成...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Finalizing...",
+      "zh": "正在完成...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Frameworks",
+      "zh": "框架",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Frameworks",
+      "zh": "框架",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Give LM Studio Accessibility access so the global shortcut can send the transcript into the app you are currently using.",
+      "zh": "请授予 LM Studio 辅助功能权限，全局快捷键才能将转写文本输入到当前使用的应用。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Give LM Studio Accessibility access so the global shortcut can send the transcript into the app you are currently using.",
+      "zh": "请授予 LM Studio 辅助功能权限，全局快捷键才能将转写文本输入到当前使用的应用。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Global hotkey",
+      "zh": "全局热键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Global hotkey",
+      "zh": "全局热键",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Go ahead and publish something",
+      "zh": "发布点内容吧",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Go ahead and publish something",
+      "zh": "发布点内容吧",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Go Back",
+      "zh": "返回",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Go Back",
+      "zh": "返回",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Go Back",
+      "zh": "返回",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "GPUs",
+      "zh": "GPU",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "children",
+      "en": "GPUs",
+      "zh": "GPU",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "title",
+      "en": "GPUs",
+      "zh": "GPU",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "GPUs",
+      "zh": "GPU",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Guardrails",
+      "zh": "防护",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Guardrails",
+      "zh": "防护",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Hugging Face Download Token",
+      "zh": "Hugging Face 下载令牌",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Hugging Face Download Token",
+      "zh": "Hugging Face 下载令牌",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Hugging Face Search Token",
+      "zh": "Hugging Face 搜索令牌",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Hugging Face Search Token",
+      "zh": "Hugging Face 搜索令牌",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Hugging Face Tokens",
+      "zh": "Hugging Face 令牌",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Hugging Face Tokens",
+      "zh": "Hugging Face 令牌",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Image downscaling preferences",
+      "zh": "图片缩放偏好",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Image downscaling preferences",
+      "zh": "图片缩放偏好",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Image Input",
+      "zh": "图像输入",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Image Input",
+      "zh": "图像输入",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "in the browser",
+      "zh": "在浏览器中",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "in the browser",
+      "zh": "在浏览器中",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Installed version details",
+      "zh": "已安装版本详情",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Installed version details",
+      "zh": "已安装版本详情",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Installed versions",
+      "zh": "已安装版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Installed versions",
+      "zh": "已安装版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Instant launch",
+      "zh": "即时启动",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Instant launch",
+      "zh": "即时启动",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Items you publish to the Hub will appear here.",
+      "zh": "你发布到 Hub 的内容会显示在这里。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Items you publish to the Hub will appear here.",
+      "zh": "你发布到 Hub 的内容会显示在这里。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "JIT models auto-evict",
+      "zh": "JIT 模型自动清理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "JIT models auto-evict",
+      "zh": "JIT 模型自动清理",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Last message only",
+      "zh": "仅最后一条消息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Last message only",
+      "zh": "仅最后一条消息",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Latest version",
+      "zh": "最新版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Latest version",
+      "zh": "最新版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Latest version installed",
+      "zh": "已安装最新版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Latest version installed",
+      "zh": "已安装最新版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Light",
+      "zh": "浅色",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Light",
+      "zh": "浅色",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "displayName",
+      "en": "Light",
+      "zh": "浅色",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "displayName",
+      "en": "Light",
+      "zh": "浅色",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Light",
+      "zh": "浅色",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Llama.cpp Engine Log Level",
+      "zh": "Llama.cpp 引擎日志级别",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Llama.cpp Engine Log Level",
+      "zh": "Llama.cpp 引擎日志级别",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "LM Studio is checking whether macOS already trusts it for input mode.",
+      "zh": "LM Studio 正在检查 macOS 是否已信任其输入模式。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "LM Studio is checking whether macOS already trusts it for input mode.",
+      "zh": "LM Studio 正在检查 macOS 是否已信任其输入模式。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Load Anyway",
+      "zh": "仍然加载",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Load Anyway",
+      "zh": "仍然加载",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Loading...",
+      "zh": "加载中...",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Loading...",
+      "zh": "加载中...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Logging out removes the compute-device identity from this machine so it can log in normally again.",
+      "zh": "退出登录会从本机移除计算设备身份，以便恢复正常登录。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Logging out removes the compute-device identity from this machine so it can log in normally again.",
+      "zh": "退出登录会从本机移除计算设备身份，以便恢复正常登录。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Login or create an account",
+      "zh": "登录或创建账号",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Login or create an account",
+      "zh": "登录或创建账号",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Manage versions",
+      "zh": "管理版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Manage versions",
+      "zh": "管理版本",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Memory Capacity",
+      "zh": "内存容量",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Memory Capacity",
+      "zh": "内存容量",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Microphone access",
+      "zh": "麦克风访问",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Microphone access",
+      "zh": "麦克风访问",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Model Loading Guardrails",
+      "zh": "模型加载防护",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Model Loading Guardrails",
+      "zh": "模型加载防护",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Model maximum",
+      "zh": "模型最大值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "label",
+      "en": "Model maximum",
+      "zh": "模型最大值",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Move deleted chats and folders to Trash",
+      "zh": "将删除的对话和文件夹移到回收站",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Move deleted chats and folders to Trash",
+      "zh": "将删除的对话和文件夹移到回收站",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Name",
+      "zh": "名称",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Name",
+      "zh": "名称",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Never exceed",
+      "zh": "从不超过",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Never exceed",
+      "zh": "从不超过",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Next",
+      "zh": "下一步",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Next",
+      "zh": "下一步",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "No restriction (not recommended)",
+      "zh": "无限制（不推荐）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "label",
+      "en": "No restriction (not recommended)",
+      "zh": "无限制（不推荐）",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Normal",
+      "zh": "正常",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Normal",
+      "zh": "正常",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Off",
+      "zh": "关",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Off",
+      "zh": "关",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "downloads_window.js",
+      "prop": "displayName",
+      "en": "Off",
+      "zh": "关",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "displayName",
+      "en": "Off",
+      "zh": "关",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Off",
+      "zh": "关",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "On-Demand Loading and Model TTL",
+      "zh": "按需加载与模型 TTL",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "On-Demand Loading and Model TTL",
+      "zh": "按需加载与模型 TTL",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "description",
+      "en": "Once Accessibility access is granted, the shortcut recorder appears here.",
+      "zh": "授予辅助功能权限后，快捷键录制器会显示在这里。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "description",
+      "en": "Once Accessibility access is granted, the shortcut recorder appears here.",
+      "zh": "授予辅助功能权限后，快捷键录制器会显示在这里。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "One moment! Your preset has uncommitted changes.",
+      "zh": "稍等！你的预设还有未提交的更改。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "One moment! Your preset has uncommitted changes.",
+      "zh": "稍等！你的预设还有未提交的更改。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "One permission unlocks it",
+      "zh": "一项权限即可解锁",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "One permission unlocks it",
+      "zh": "一项权限即可解锁",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Open in an external window",
+      "zh": "在外部窗口打开",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "label",
+      "en": "Open in an external window",
+      "zh": "在外部窗口打开",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "label",
+      "en": "Open in an external window",
+      "zh": "在外部窗口打开",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Open in browser",
+      "zh": "在浏览器中打开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "tooltip",
+      "en": "Open in browser",
+      "zh": "在浏览器中打开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Overwrite the preset in the Hub and replace it with your local version",
+      "zh": "覆盖 Hub 上的预设并替换为本地版本",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Overwrite the preset in the Hub and replace it with your local version",
+      "zh": "覆盖 Hub 上的预设并替换为本地版本",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Owner",
+      "zh": "所有者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Owner",
+      "zh": "所有者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Owner",
+      "zh": "所有者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Paused",
+      "zh": "已暂停",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Paused",
+      "zh": "已暂停",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Permissions",
+      "zh": "权限",
+      "expectedCount": 4,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Permissions",
+      "zh": "权限",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Permissions",
+      "zh": "权限",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Please sign in to your LM Studio account to use LM Link.",
+      "zh": "请登录 LM Studio 账号以使用 LM Link。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Please sign in to your LM Studio account to use LM Link.",
+      "zh": "请登录 LM Studio 账号以使用 LM Link。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Please sign in to your LM Studio account to use LM Link.",
+      "zh": "请登录 LM Studio 账号以使用 LM Link。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Please sign in to your LM Studio account to use LM Link.",
+      "zh": "请登录 LM Studio 账号以使用 LM Link。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Press Escape to cancel recording.",
+      "zh": "按 Esc 取消录制。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Press Escape to cancel recording.",
+      "zh": "按 Esc 取消录制。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Public",
+      "zh": "公开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Public",
+      "zh": "公开",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Publish to the LM Studio Hub",
+      "zh": "发布到 LM Studio Hub",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Publish to the LM Studio Hub",
+      "zh": "发布到 LM Studio Hub",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "RAM + VRAM",
+      "zh": "内存 + 显存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "RAM + VRAM",
+      "zh": "内存 + 显存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Randomly generated identifier for this device in the Link network",
+      "zh": "此设备在 Link 网络中随机生成的标识符",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Randomly generated identifier for this device in the Link network",
+      "zh": "此设备在 Link 网络中随机生成的标识符",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Randomly generated identifier for this device in the Link network",
+      "zh": "此设备在 Link 网络中随机生成的标识符",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Randomly generated identifier for this device in the Link network",
+      "zh": "此设备在 Link 网络中随机生成的标识符",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Read the docs",
+      "zh": "阅读文档",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Read the docs",
+      "zh": "阅读文档",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Read the docs about preset publishing",
+      "zh": "阅读预设发布文档",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Read the docs about preset publishing",
+      "zh": "阅读预设发布文档",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "message",
+      "en": "Recording canceled.",
+      "zh": "录音已取消。",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "message",
+      "en": "Recording canceled.",
+      "zh": "录音已取消。",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Refreshing...",
+      "zh": "刷新中...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Refreshing...",
+      "zh": "刷新中...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Release Notes",
+      "zh": "发行说明",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Release Notes",
+      "zh": "发行说明",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Release Notes",
+      "zh": "发行说明",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "text",
+      "en": "Report Bug",
+      "zh": "报告 Bug",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "text",
+      "en": "Report Bug",
+      "zh": "报告 Bug",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Reset all",
+      "zh": "全部重置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Reset all",
+      "zh": "全部重置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "tooltip",
+      "en": "Reset to default",
+      "zh": "恢复默认",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "tooltip",
+      "en": "Reset to default",
+      "zh": "恢复默认",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Resize images such that the longest edge is no larger than the value above. Proportions are maintained.",
+      "zh": "缩放图片，使最长边不超过上述值，并保持比例。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Resize images such that the longest edge is no larger than the value above. Proportions are maintained.",
+      "zh": "缩放图片，使最长边不超过上述值，并保持比例。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Runtime Detail",
+      "zh": "运行时详情",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Runtime Detail",
+      "zh": "运行时详情",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Runtime Selections",
+      "zh": "运行时选择",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Runtime Selections",
+      "zh": "运行时选择",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "sectionTitle",
+      "en": "Runtime Settings",
+      "zh": "运行时设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "sectionTitle",
+      "en": "Runtime Settings",
+      "zh": "运行时设置",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Runtime updates channel",
+      "zh": "运行时更新通道",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Runtime updates channel",
+      "zh": "运行时更新通道",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Scroll message to top on send",
+      "zh": "发送后将消息滚动到顶部",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Scroll message to top on send",
+      "zh": "发送后将消息滚动到顶部",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "placeholder",
+      "en": "Search...",
+      "zh": "搜索...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "placeholder",
+      "en": "Search...",
+      "zh": "搜索...",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "placeholder",
+      "en": "Select a language",
+      "zh": "选择语言",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "placeholder",
+      "en": "Select a language",
+      "zh": "选择语言",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Select an option",
+      "zh": "选择一个选项",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Select an option",
+      "zh": "选择一个选项",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "placeholder",
+      "en": "Select an owner",
+      "zh": "选择所有者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "placeholder",
+      "en": "Select an owner",
+      "zh": "选择所有者",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Show all",
+      "zh": "显示全部",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Show all",
+      "zh": "显示全部",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Show Resource Consumption Widget",
+      "zh": "显示资源占用小组件",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Show Resource Consumption Widget",
+      "zh": "显示资源占用小组件",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Show tab strip scrollbar",
+      "zh": "显示标签条滚动条",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Show tab strip scrollbar",
+      "zh": "显示标签条滚动条",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Show token count in chat listings",
+      "zh": "在对话列表中显示 Token 数",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Show token count in chat listings",
+      "zh": "在对话列表中显示 Token 数",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Shows advanced controls and settings.",
+      "zh": "显示高级控件与设置。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Shows advanced controls and settings.",
+      "zh": "显示高级控件与设置。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Shows advanced controls and settings.",
+      "zh": "显示高级控件与设置。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Shows advanced controls and settings.",
+      "zh": "显示高级控件与设置。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Sign in required",
+      "zh": "需要登录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Sign in required",
+      "zh": "需要登录",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Some models have preferred maximum image dimensions.",
+      "zh": "部分模型有首选的最大图片尺寸。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Some models have preferred maximum image dimensions.",
+      "zh": "部分模型有首选的最大图片尺寸。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Start or stop transcription from anywhere while the app is running.",
+      "zh": "应用运行时可随时开始或停止转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Start or stop transcription from anywhere while the app is running.",
+      "zh": "应用运行时可随时开始或停止转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Start or stop transcription from anywhere while the app is running.",
+      "zh": "应用运行时可随时开始或停止转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Start or stop transcription from anywhere while the app is running.",
+      "zh": "应用运行时可随时开始或停止转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Start transcription from anywhere",
+      "zh": "随时随地开始转写",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Start transcription from anywhere",
+      "zh": "随时随地开始转写",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Stay in flow",
+      "zh": "保持流畅",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Stay in flow",
+      "zh": "保持流畅",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Supported for Llama.cpp. Uses the new integration architecture to enable more frequent engine updates.",
+      "zh": "支持 llama.cpp。采用新的集成架构，可更频繁地更新引擎。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Supported for Llama.cpp. Uses the new integration architecture to enable more frequent engine updates.",
+      "zh": "支持 llama.cpp。采用新的集成架构，可更频繁地更新引擎。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Supported for Llama.cpp. Uses the new integration architecture to enable more frequent engine updates.",
+      "zh": "支持 llama.cpp。采用新的集成架构，可更频繁地更新引擎。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Supported for Llama.cpp. Uses the new integration architecture to enable more frequent engine updates.",
+      "zh": "支持 llama.cpp。采用新的集成架构，可更频繁地更新引擎。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "The following files didn't migrate:",
+      "zh": "以下文件未能迁移：",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "The following files didn't migrate:",
+      "zh": "以下文件未能迁移：",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "This name is shown to other devices in LM Link",
+      "zh": "此名称会显示给 LM Link 中的其他设备",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "This name is shown to other devices in LM Link",
+      "zh": "此名称会显示给 LM Link 中的其他设备",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "This name is shown to other devices in LM Link",
+      "zh": "此名称会显示给 LM Link 中的其他设备",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "This name is shown to other devices in LM Link",
+      "zh": "此名称会显示给 LM Link 中的其他设备",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Total tokens",
+      "zh": "总 Token 数",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "label",
+      "en": "Total tokens",
+      "zh": "总 Token 数",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Total tokens",
+      "zh": "总 Token 数",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Trace",
+      "zh": "跟踪",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Trace",
+      "zh": "跟踪",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Transcription",
+      "zh": "转写",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Transcription",
+      "zh": "转写",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Transcription",
+      "zh": "转写",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "displayName",
+      "en": "Transcription",
+      "zh": "转写",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "description",
+      "en": "Trigger transcription without switching back to the app first.",
+      "zh": "无需先切回应用即可触发转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "description",
+      "en": "Trigger transcription without switching back to the app first.",
+      "zh": "无需先切回应用即可触发转写。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Unified Memory",
+      "zh": "统一内存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Unified Memory",
+      "zh": "统一内存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "primaryActionLabel",
+      "en": "Update",
+      "zh": "更新",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Update",
+      "zh": "更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Update",
+      "zh": "更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Update channel for engine and other runtime updates",
+      "zh": "引擎与其他运行时的更新通道",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Update channel for engine and other runtime updates",
+      "zh": "引擎与其他运行时的更新通道",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Update channel for engine and other runtime updates",
+      "zh": "引擎与其他运行时的更新通道",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Update channel for engine and other runtime updates",
+      "zh": "引擎与其他运行时的更新通道",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "message",
+      "en": "Use at least one modifier key.",
+      "zh": "请至少使用一个修饰键。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "message",
+      "en": "Use at least one modifier key.",
+      "zh": "请至少使用一个修饰键。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Use LM Studio Engine Protocol",
+      "zh": "使用 LM Studio 引擎协议",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Use LM Studio Engine Protocol",
+      "zh": "使用 LM Studio 引擎协议",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Version Manager",
+      "zh": "版本管理器",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Version Manager",
+      "zh": "版本管理器",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "View on the Hub",
+      "zh": "在 Hub 查看",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "View on the Hub",
+      "zh": "在 Hub 查看",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Warning",
+      "zh": "警告",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Warning",
+      "zh": "警告",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "When disabled, peers cannot discover or load this machine's models.",
+      "zh": "停用后，其他设备将无法发现或加载本机的模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "When disabled, peers cannot discover or load this machine's models.",
+      "zh": "停用后，其他设备将无法发现或加载本机的模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "When disabled, peers cannot discover or load this machine's models.",
+      "zh": "停用后，其他设备将无法发现或加载本机的模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "When disabled, peers cannot discover or load this machine's models.",
+      "zh": "停用后，其他设备将无法发现或加载本机的模型。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Where to show per-message generation stats, if available",
+      "zh": "如有生成统计，选择显示位置",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "Where to show per-message generation stats, if available",
+      "zh": "如有生成统计，选择显示位置",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "You haven’t published anything to the Hub yet!",
+      "zh": "你还没有在 Hub 上发布过内容！",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "You haven’t published anything to the Hub yet!",
+      "zh": "你还没有在 Hub 上发布过内容！",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Allow loading models on this machine",
+      "zh": "允许在此机器上加载模型",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Allow loading models on this machine",
+      "zh": "允许在此机器上加载模型",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "text",
+      "en": "Always allows loading, even if it may cause instability or crashes.",
+      "zh": "始终允许加载，即使可能导致不稳定或崩溃。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "text",
+      "en": "Always allows loading, even if it may cause instability or crashes.",
+      "zh": "始终允许加载，即使可能导致不稳定或崩溃。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Font Weight",
+      "zh": "字重",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Font Weight",
+      "zh": "字重",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Full height tab style",
+      "zh": "全高标签页样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Full height tab style",
+      "zh": "全高标签页样式",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "GPU fill order index",
+      "zh": "GPU 填充顺序索引",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "title",
+      "en": "GPU fill order index",
+      "zh": "GPU 填充顺序索引",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "GPU fill order index",
+      "zh": "GPU 填充顺序索引",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Grab to drag and reorder",
+      "zh": "拖动以重新排序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "title",
+      "en": "Grab to drag and reorder",
+      "zh": "拖动以重新排序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Grab to drag and reorder",
+      "zh": "拖动以重新排序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "In tooltip only",
+      "zh": "仅在提示中显示",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "In tooltip only",
+      "zh": "仅在提示中显示",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "oMLX disk cache",
+      "zh": "oMLX 磁盘缓存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "oMLX disk cache",
+      "zh": "oMLX 磁盘缓存",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "oMLX prompt-cache disk budget",
+      "zh": "oMLX 提示词缓存磁盘上限",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "oMLX prompt-cache disk budget",
+      "zh": "oMLX 提示词缓存磁盘上限",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Reset onboarding dialogs",
+      "zh": "重置新手引导对话框",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Reset onboarding dialogs",
+      "zh": "重置新手引导对话框",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Show reasoning block vignette",
+      "zh": "显示推理块渐晕",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Show reasoning block vignette",
+      "zh": "显示推理块渐晕",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Sidebar sort",
+      "zh": "侧边栏排序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Sidebar sort",
+      "zh": "侧边栏排序",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Speed up repeated prompts. Auto uses about half the available disk space. Applies on next model load.",
+      "zh": "加速重复提示词。自动模式使用约一半可用磁盘空间。下次加载模型时生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Speed up repeated prompts. Auto uses about half the available disk space. Applies on next model load.",
+      "zh": "加速重复提示词。自动模式使用约一半可用磁盘空间。下次加载模型时生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Speed up repeated prompts. Auto uses about half the available disk space. Applies on next model load.",
+      "zh": "加速重复提示词。自动模式使用约一半可用磁盘空间。下次加载模型时生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Speed up repeated prompts. Auto uses about half the available disk space. Applies on next model load.",
+      "zh": "加速重复提示词。自动模式使用约一半可用磁盘空间。下次加载模型时生效。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "placeholder",
+      "en": "Unassigned",
+      "zh": "未分配",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "placeholder",
+      "en": "Unassigned",
+      "zh": "未分配",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Updates are managed by your system’s package manager.",
+      "zh": "更新由系统包管理器管理。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "subtitle",
+      "en": "Updates are managed by your system’s package manager.",
+      "zh": "更新由系统包管理器管理。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "title",
+      "en": "Updates are managed by your system’s package manager.",
+      "zh": "更新由系统包管理器管理。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "subtitle",
+      "en": "Updates are managed by your system’s package manager.",
+      "zh": "更新由系统包管理器管理。",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "days",
+      "zh": "天",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "days",
+      "zh": "天",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "new",
+      "zh": "新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "new",
+      "zh": "新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "refreshing",
+      "zh": "刷新中",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "refreshing",
+      "zh": "刷新中",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "rounded",
+      "zh": "圆角",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "children",
+      "en": "rounded",
+      "zh": "圆角",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "rounded",
+      "zh": "圆角",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "checking-for-updates-active",
+      "zh": "正在检查更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "checking-for-updates-active",
+      "zh": "正在检查更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "downloading-update",
+      "zh": "正在下载更新",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "downloading-update",
+      "zh": "正在下载更新",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "<No Value>",
+      "zh": "<无值>",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "gpu_window.js",
+      "prop": "children",
+      "en": "<No Value>",
+      "zh": "<无值>",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "<No Value>",
+      "zh": "<无值>",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Illustration of multiple devices connected",
+      "zh": "多台设备连接的插图",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Two lmmys talking through a cup phone",
+      "zh": "两个 Lmmy 用纸杯电话交谈",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Profile avatar",
+      "zh": "个人头像",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "Profile avatar",
+      "zh": "个人头像",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "lm studio logo",
+      "zh": "LM Studio 标志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "lm studio logo",
+      "zh": "LM Studio 标志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "LM Studio logo",
+      "zh": "LM Studio 标志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "LM Studio logo",
+      "zh": "LM Studio 标志",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Lmmy (the mascot) outlined",
+      "zh": "Lmmy（吉祥物）轮廓",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "Lmmy (the mascot) outlined",
+      "zh": "Lmmy（吉祥物）轮廓",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "alt",
+      "en": "Lmmy (LM Studio mascot) the Builder, standing with a hammer and toolbox",
+      "zh": "Lmmy（LM Studio 吉祥物）建造者，手持锤子和工具箱",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "4092.js",
+      "prop": "alt",
+      "en": "Lmmy (LM Studio mascot) the Builder, standing with a hammer and toolbox",
+      "zh": "Lmmy（LM Studio 吉祥物）建造者，手持锤子和工具箱",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "English",
+      "zh": "英语",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "4092.js",
+      "prop": "children",
+      "en": "English",
+      "zh": "英语",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Server Port",
+      "zh": "服务器端口",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Require Authentication",
+      "zh": "要求身份验证",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Manage Tokens",
+      "zh": "管理令牌",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Allow per-request MCPs",
+      "zh": "允许按请求使用 MCP",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Allow calling servers from mcp.json",
+      "zh": "允许调用 mcp.json 中的服务器",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "title",
+      "en": "Allow calling servers from mcp.json",
+      "zh": "允许调用 mcp.json 中的服务器",
+      "expectedCount": 1,
+      "category": "sentence"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Deny",
+      "zh": "拒绝",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Deny",
+      "zh": "拒绝",
+      "expectedCount": 1,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "displayName",
+      "en": "Allow",
+      "zh": "允许",
+      "expectedCount": 2,
+      "category": "label"
+    },
+    {
+      "file": "main_window.js",
+      "prop": "children",
+      "en": "Allow",
+      "zh": "允许",
+      "expectedCount": 1,
+      "category": "label"
+    }
+  ],
+  "exacts": [
+    {
+      "file": "main_window.js",
+      "from": "S=!0===e?\"Hide sidebar\":\"Show sidebar\"",
+      "to": "S=!0===e?\"隐藏侧边栏\":\"显示侧边栏\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "tooltip:u?\"Hide sidebar\":\"Show sidebar\"",
+      "to": "tooltip:u?\"隐藏侧边栏\":\"显示侧边栏\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "_=S?\"Cancel model load\":void 0!==w?\"Disable generator plugin\":\"Unload model\"",
+      "to": "_=S?\"取消模型加载\":void 0!==w?\"禁用生成器插件\":\"卸载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.chat,\"Chat\"",
+      "to": ".APP_PAGE_PATHS.chat,\"对话\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.discover,\"Model Search\"",
+      "to": ".APP_PAGE_PATHS.discover,\"模型搜索\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.developer,\"Developer\"",
+      "to": ".APP_PAGE_PATHS.developer,\"开发者\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.models,\"Library\"",
+      "to": ".APP_PAGE_PATHS.models,\"资源库\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.settings,\"Settings\"",
+      "to": ".APP_PAGE_PATHS.settings,\"设置\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.reportBug,\"Report Bug\"",
+      "to": ".APP_PAGE_PATHS.reportBug,\"报告问题\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": ".APP_PAGE_PATHS.home,\"Home\"",
+      "to": ".APP_PAGE_PATHS.home,\"主页\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "NEW_FOLDER_NAME=\"New Folder\"",
+      "to": "NEW_FOLDER_NAME=\"新建文件夹\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"New Folder\"]",
+      "to": "\"新建文件夹\"]",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Hide sidebar\"",
+      "to": "\"隐藏侧边栏\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Show sidebar\"",
+      "to": "\"显示侧边栏\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Unload model\"",
+      "to": "\"卸载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Main navigation\"",
+      "to": "\"主导航\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"App sidebar\"",
+      "to": "\"应用侧边栏\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Sidebar options\"",
+      "to": "\"侧边栏选项\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"App Settings\"",
+      "to": "\"应用设置\"",
+      "expectedCount": 6
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Close settings\"",
+      "to": "\"关闭设置\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"This is LMmy\"",
+      "to": "\"这是 LMmy\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Lmmy the space invader\"",
+      "to": "\"Lmmy 太空入侵者\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "name:\"Model Search\"",
+      "to": "name:\"模型搜索\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "name:\"My Models\"",
+      "to": "name:\"我的模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Downloads\"",
+      "to": "\"aria-label\":\"下载\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Clear search\"",
+      "to": "\"aria-label\":\"清除搜索\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Split view\"",
+      "to": "\"aria-label\":\"分屏视图\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Models directory options\"",
+      "to": "\"aria-label\":\"模型目录选项\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "defaultMessage:\"Clear search\"",
+      "to": "defaultMessage:\"清除搜索\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "d=\"Clear search\"",
+      "to": "d=\"清除搜索\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"View All\"",
+      "to": "\"全部\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Drafters\"",
+      "to": "\"草稿模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Text Embedding\"",
+      "to": "\"文本嵌入\"",
+      "expectedCount": 4
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Decision Models\"",
+      "to": "\"决策模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`Fits on ${o}`",
+      "to": "`适合 ${o}`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Fits on this device\"",
+      "to": "\"适合此设备\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`Staff picks up to ${(0,c.formatMemoryBytes)(n.estimatedFitCapacityBytes)}`",
+      "to": "`精选推荐（最高 ${(0,c.formatMemoryBytes)(n.estimatedFitCapacityBytes)}）`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Estimating model capacity…\"",
+      "to": "\"正在估算模型容量…\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Show Sidebar\"",
+      "to": "\"显示侧边栏\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Hide Sidebar\"",
+      "to": "\"隐藏侧边栏\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Model Search\"",
+      "to": "routeName:\"模型搜索\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Library\"",
+      "to": "routeName:\"资源库\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Settings\"",
+      "to": "routeName:\"设置\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Model Server\"",
+      "to": "routeName:\"模型服务器\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Report Bug\"",
+      "to": "routeName:\"报告问题\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Home\"",
+      "to": "routeName:\"主页\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Transcription\"",
+      "to": "routeName:\"转写\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"Editor\"",
+      "to": "routeName:\"编辑器\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "routeName:\"App\"",
+      "to": "routeName:\"应用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "name:\"Downloads\"",
+      "to": "name:\"下载\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"General\"",
+      "to": "displayName:\"通用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Appearance\"",
+      "to": "displayName:\"外观\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Developer\"",
+      "to": "displayName:\"开发者\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Chat\"",
+      "to": "displayName:\"对话\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Model Defaults\"",
+      "to": "displayName:\"模型默认值\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Integrations\"",
+      "to": "displayName:\"集成\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Runtime\"",
+      "to": "displayName:\"运行时\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Hardware\"",
+      "to": "displayName:\"硬件\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Account\"",
+      "to": "displayName:\"账户\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Configuration\"",
+      "to": "displayName:\"配置\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Debug\"",
+      "to": "displayName:\"调试\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Toggle server port and options popover\"",
+      "to": "\"aria-label\":\"切换服务器端口与选项弹窗\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"More options\"",
+      "to": "\"aria-label\":\"更多选项\"",
+      "expectedCount": 5
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Close model loader popover and clear filter term\"",
+      "to": "\"aria-label\":\"关闭模型加载器弹窗并清除筛选词\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "tooltip:\"Clear logs\"",
+      "to": "tooltip:\"清除日志\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "tooltip:\"Open in new window\"",
+      "to": "tooltip:\"在新窗口打开\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Hide Logs\"",
+      "to": "\"隐藏日志\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Expand Logs\"",
+      "to": "\"展开日志\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": ",\"Local Server\"]",
+      "to": ",\"本地服务器\"]",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": ",\"Developer Docs\"]",
+      "to": ",\"开发者文档\"]",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": ",\"Server Settings\"]",
+      "to": ",\"服务器设置\"]",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Loaded Models\"",
+      "to": "\"已加载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Recency\"",
+      "to": "displayName:\"最近使用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Size\"",
+      "to": "displayName:\"大小\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"Downloaded\"",
+      "to": "displayName:\"已下载\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:[\"Press \",window.platform.isMac?\"⌘\":\"Ctrl + \",\"L to load a model\"]",
+      "to": "children:[\"按 \",window.platform.isMac?\"⌘\":\"Ctrl + \",\"L 加载模型\"]",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Developer\"",
+      "to": "title:\"开发者\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"stopped\"===o?\"Stopped\"",
+      "to": "\"stopped\"===o?\"已停止\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"Load Model\"",
+      "to": "\"aria-label\":\"加载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"NEW\"",
+      "to": "children:\"新\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "placeholder:\"Search\"",
+      "to": "placeholder:\"搜索\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Last updated\"",
+      "to": "\"最后更新\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`More from ${d}`",
+      "to": "`更多来自 ${d}`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "?\"Vision\":null",
+      "to": "?\"视觉\":null",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "?\"Tool Use\":null",
+      "to": "?\"工具调用\":null",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "?\"Reasoning\":null",
+      "to": "?\"推理\":null",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Just now\"",
+      "to": "\"刚刚\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Less than 1 minute ago\"",
+      "to": "\"不到 1 分钟前\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"1 min ago\"",
+      "to": "\"1 分钟前\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`${e} mins ago`",
+      "to": "`${e} 分钟前`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"1 hour ago\"",
+      "to": "\"1 小时前\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`${e} hours ago`",
+      "to": "`${e} 小时前`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"1 day ago\"",
+      "to": "\"1 天前\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "`${e} days ago`",
+      "to": "`${e} 天前`",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "return\"Unknown\"",
+      "to": "return\"未知\"",
+      "expectedCount": 7
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Loading options...\"",
+      "to": "\"正在加载选项...\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Show Gen Info\"",
+      "to": "\"显示生成信息\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Auto-latch onto generating message\"",
+      "to": "\"自动跟随生成中的消息\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "subtitle:\"Display CPU/RAM usage in the app sidebar footer\"",
+      "to": "subtitle:\"在应用侧边栏底部显示 CPU/内存占用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Chats and folders you delete will be force deleted and cannot be recovered.\"",
+      "to": "\"删除的对话和文件夹将被永久删除，无法恢复。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Chats and folders you delete will be moved to your operating system's Trash bin.\"",
+      "to": "\"删除的对话和文件夹将被移到操作系统的回收站。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Double click chat/folder renames\"",
+      "to": "title:\"双击对话/文件夹重命名\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "sectionTitleTranslationKey:\"Conversation Auto-Naming\"",
+      "to": "sectionTitleTranslationKey:\"对话自动命名\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "label:\"Requires holding Alt/Option\"",
+      "to": "label:\"需要按住 Alt/Option\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "labelSubtext:\"Only loads when manually confirmed with Alt/Option.\"",
+      "to": "labelSubtext:\"仅在按住 Alt/Option 手动确认时加载。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Tools you allow to run without confirmation will appear here\"",
+      "to": "\"你允许无需确认即可运行的工具会显示在这里\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Allow the following tools to run without confirmation\"",
+      "to": "\"允许以下工具无需确认即可运行\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\" - Release notes\"",
+      "to": "\" - 发行说明\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"aria-label\":\"More actions\"",
+      "to": "\"aria-label\":\"更多操作\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Info (default)\"",
+      "to": "\"信息（默认）\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Show Gen Info\"",
+      "to": "\"显示生成信息\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Auto-latch onto generating message\"",
+      "to": "\"自动跟随生成中的消息\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "subtitle:\"Display CPU/RAM usage in the app sidebar footer\"",
+      "to": "subtitle:\"在应用侧边栏底部显示 CPU/内存占用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Chats and folders you delete will be force deleted and cannot be recovered.\"",
+      "to": "\"删除的对话和文件夹将被永久删除，无法恢复。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Chats and folders you delete will be moved to your operating system's Trash bin.\"",
+      "to": "\"删除的对话和文件夹将被移到操作系统的回收站。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "title:\"Double click chat/folder renames\"",
+      "to": "title:\"双击对话/文件夹重命名\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "sectionTitleTranslationKey:\"Conversation Auto-Naming\"",
+      "to": "sectionTitleTranslationKey:\"对话自动命名\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "label:\"Requires holding Alt/Option\"",
+      "to": "label:\"需要按住 Alt/Option\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "labelSubtext:\"Only loads when manually confirmed with Alt/Option.\"",
+      "to": "labelSubtext:\"仅在按住 Alt/Option 手动确认时加载。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Tools you allow to run without confirmation will appear here\"",
+      "to": "\"你允许无需确认即可运行的工具会显示在这里\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Allow the following tools to run without confirmation\"",
+      "to": "\"允许以下工具无需确认即可运行\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\" - Release notes\"",
+      "to": "\" - 发行说明\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"aria-label\":\"More actions\"",
+      "to": "\"aria-label\":\"更多操作\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "\"Info (default)\"",
+      "to": "\"信息（默认）\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Integrations\"",
+      "to": "title:\"集成\"",
+      "expectedCount": 4
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"OFF\"",
+      "to": "displayName:\"关\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "displayName:\"ON\"",
+      "to": "displayName:\"开\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "a??\"Copy\"",
+      "to": "a??\"复制\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "title:\"Integrations\"",
+      "to": "title:\"集成\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "4092.js",
+      "from": "displayName:\"OFF\"",
+      "to": "displayName:\"关\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "4092.js",
+      "from": "displayName:\"ON\"",
+      "to": "displayName:\"开\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "l=\"Copy\"",
+      "to": "l=\"复制\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Login & Enable LM Link\"",
+      "to": "\"登录并启用 LM Link\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Use your local models, remotely.\"",
+      "to": "\"远程使用你的本地模型。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Load models on remote machines and use them as if they are local.\"",
+      "to": "\"在远程机器上加载模型，像本地模型一样使用。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"End-to-end encrypted. Works for local devices, LLM rigs, or cloud VMs.\"",
+      "to": "\"端到端加密。适用于本地设备、LLM 主机或云虚拟机。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Learn how it works\"",
+      "to": "\"了解工作原理\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Why do I need to log in?\"",
+      "to": "\"为什么需要登录？\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Finding best options...\"",
+      "to": "\"正在寻找最佳选项...\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Introducing LM Link\"",
+      "to": "\"隆重推出 LM Link\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Introducing LM Link. \"",
+      "to": "\"隆重推出 LM Link。\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Enter a search term\"",
+      "to": "\"输入搜索词\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"Filtering results...\"",
+      "to": "\"正在筛选结果...\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"No results found\"",
+      "to": "\"未找到结果\"",
+      "expectedCount": 3
+    },
+    {
+      "file": "main_window.js",
+      "from": "clearTooltip:\"Clear search results\"",
+      "to": "clearTooltip:\"清除搜索结果\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Server Port\"",
+      "to": "children:\"服务器端口\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Require Authentication\"",
+      "to": "children:\"要求身份验证\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:[\"Active API Keys:\",\" \",",
+      "to": "children:[\"活动 API 密钥：\",\" \",",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Manage Tokens\"",
+      "to": "children:\"管理令牌\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Allow per-request MCPs\"",
+      "to": "children:\"允许按请求使用 MCP\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Allow calling servers from mcp.json\"",
+      "to": "children:\"允许调用 mcp.json 中的服务器\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\" Load Model\"",
+      "to": "\" 加载模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Deny\"",
+      "to": "children:\"拒绝\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Allow\"",
+      "to": "children:\"允许\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Allow calling servers from mcp.json\"",
+      "to": "title:\"允许调用 mcp.json 中的服务器\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "description:\"API clients can use servers you defined in your mcp.json in LM Studio\"",
+      "to": "description:\"API 客户端可以使用你在 LM Studio 的 mcp.json 中定义的服务器\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Overview\"",
+      "to": "title:\"概览\"",
+      "expectedCount": 6
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Overview\"",
+      "to": "prettyName:\"概览\"",
+      "expectedCount": 6
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Quickstart\"",
+      "to": "title:\"快速上手\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Quickstart\"",
+      "to": "prettyName:\"快速上手\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Stateful Chats\"",
+      "to": "title:\"有状态对话\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Stateful Chats\"",
+      "to": "prettyName:\"有状态对话\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Streaming events\"",
+      "to": "title:\"流式事件\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Streaming events\"",
+      "to": "prettyName:\"流式事件\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Chat with a model\"",
+      "to": "title:\"与模型对话\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Chat with a model\"",
+      "to": "prettyName:\"与模型对话\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"List your models\"",
+      "to": "title:\"列出你的模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"List your models\"",
+      "to": "prettyName:\"列出你的模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Load a model\"",
+      "to": "title:\"加载模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Load a model\"",
+      "to": "prettyName:\"加载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Download a model\"",
+      "to": "title:\"下载模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Download a model\"",
+      "to": "prettyName:\"下载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Unload a model\"",
+      "to": "title:\"卸载模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Unload a model\"",
+      "to": "prettyName:\"卸载模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Get download status\"",
+      "to": "title:\"获取下载状态\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Get download status\"",
+      "to": "prettyName:\"获取下载状态\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"OpenAI Compatibility\"",
+      "to": "title:\"OpenAI 兼容性\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Chat Completions\"",
+      "to": "title:\"对话补全\"",
+      "expectedCount": 4
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Chat Completions\"",
+      "to": "prettyName:\"对话补全\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Completions (Legacy)\"",
+      "to": "title:\"补全（旧版）\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Completions (Legacy)\"",
+      "to": "prettyName:\"补全（旧版）\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Decisions\"",
+      "to": "title:\"决策\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Decisions\"",
+      "to": "prettyName:\"决策\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Embeddings\"",
+      "to": "title:\"嵌入\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Embeddings\"",
+      "to": "prettyName:\"嵌入\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"List Models\"",
+      "to": "title:\"列出模型\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"List Models\"",
+      "to": "prettyName:\"列出模型\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Responses\"",
+      "to": "title:\"响应\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Responses\"",
+      "to": "prettyName:\"响应\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Structured Output\"",
+      "to": "title:\"结构化输出\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Structured Output\"",
+      "to": "prettyName:\"结构化输出\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Tools and Function Calling\"",
+      "to": "title:\"工具与函数调用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Tools and Function Calling\"",
+      "to": "prettyName:\"工具与函数调用\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Anthropic Compatibility\"",
+      "to": "title:\"Anthropic 兼容性\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Messages\"",
+      "to": "title:\"消息\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Messages\"",
+      "to": "prettyName:\"消息\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Jev Compatibility\"",
+      "to": "title:\"Jev 兼容性\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Decisions (System One)\"",
+      "to": "title:\"决策（System One）\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Decisions (System One)\"",
+      "to": "prettyName:\"决策（System One）\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "title:\"Server Settings\"",
+      "to": "title:\"服务器设置\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "prettyName:\"Server Settings\"",
+      "to": "prettyName:\"服务器设置\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"running\"===o?\"Running\"",
+      "to": "\"running\"===o?\"运行中\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "\"starting\"===o?\"Starting\"",
+      "to": "\"starting\"===o?\"启动中\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": ":\"Stopping\"",
+      "to": ":\"停止中\"",
+      "expectedCount": 2
+    },
+    {
+      "file": "main_window.js",
+      "from": "defaultValue:\"OpenAI-compatible\"",
+      "to": "defaultValue:\"兼容 OpenAI\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "defaultValue:\"Anthropic-compatible\"",
+      "to": "defaultValue:\"兼容 Anthropic\"",
+      "expectedCount": 1
+    },
+    {
+      "file": "main_window.js",
+      "from": "children:\"Reachable at:\"",
+      "to": "children:\"可访问地址：\"",
+      "expectedCount": 1
+    }
+  ]
+}

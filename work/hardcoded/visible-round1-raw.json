@@ -1,0 +1,317 @@
+[
+  {
+    "en": "LM Studio",
+    "n": 16,
+    "refZh": null
+  },
+  {
+    "en": "Chat",
+    "n": 16,
+    "refZh": "聊天"
+  },
+  {
+    "en": "Model Server",
+    "n": 16,
+    "refZh": "模型服务器"
+  },
+  {
+    "en": "Library",
+    "n": 16,
+    "refZh": "资源库"
+  },
+  {
+    "en": "LM Link",
+    "n": 16,
+    "refZh": null
+  },
+  {
+    "en": "Model Search",
+    "n": 16,
+    "refZh": "模型搜索"
+  },
+  {
+    "en": "Ctrl +",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "New Folder",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "New chat",
+    "n": 8,
+    "refZh": "新建聊天"
+  },
+  {
+    "en": "Welcome",
+    "n": 8,
+    "refZh": "欢迎"
+  },
+  {
+    "en": "Lmmy the space invader",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Hide sidebar",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Unload model",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Downloads",
+    "n": 8,
+    "refZh": "下载"
+  },
+  {
+    "en": "Show Sidebar",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "App sidebar",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Main navigation",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Sidebar options",
+    "n": 8,
+    "refZh": null
+  },
+  {
+    "en": "Clear search",
+    "n": 8,
+    "refZh": "清除搜索"
+  },
+  {
+    "en": "App Settings",
+    "n": 8,
+    "refZh": "应用设置"
+  },
+  {
+    "en": "Split view",
+    "n": 8,
+    "refZh": "分屏视图"
+  },
+  {
+    "en": "Settings",
+    "n": 3,
+    "refZh": "设置"
+  },
+  {
+    "en": "General",
+    "n": 3,
+    "refZh": "通用"
+  },
+  {
+    "en": "Appearance",
+    "n": 3,
+    "refZh": "外观"
+  },
+  {
+    "en": "Developer",
+    "n": 3,
+    "refZh": "开发者"
+  },
+  {
+    "en": "Model Defaults",
+    "n": 3,
+    "refZh": "模型默认值"
+  },
+  {
+    "en": "Integrations",
+    "n": 3,
+    "refZh": "集成"
+  },
+  {
+    "en": "System",
+    "n": 3,
+    "refZh": "系统"
+  },
+  {
+    "en": "Runtime",
+    "n": 3,
+    "refZh": "运行时"
+  },
+  {
+    "en": "Ctrl + ⇧ + R",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Hardware",
+    "n": 3,
+    "refZh": "硬件"
+  },
+  {
+    "en": "Ctrl + ⇧ + H",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Account",
+    "n": 3,
+    "refZh": "账户"
+  },
+  {
+    "en": "Signed out",
+    "n": 3,
+    "refZh": "已退出登录"
+  },
+  {
+    "en": "Installed",
+    "n": 3,
+    "refZh": "已安装"
+  },
+  {
+    "en": "0.4.30 (Build 2)",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Updates channel",
+    "n": 3,
+    "refZh": "更新通道"
+  },
+  {
+    "en": "User Interface",
+    "n": 3,
+    "refZh": "用户界面"
+  },
+  {
+    "en": "简体中文 (Beta)",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "General Settings",
+    "n": 3,
+    "refZh": "通用设置"
+  },
+  {
+    "en": "Open downloads pane when starting a new model download",
+    "n": 3,
+    "refZh": "开始新模型下载时打开下载面板"
+  },
+  {
+    "en": "Always open full model loader panel",
+    "n": 3,
+    "refZh": "总是打开完整模型加载器面板"
+  },
+  {
+    "en": "Skip the quick picker and open the full model loader instead.",
+    "n": 3,
+    "refZh": "跳过快速选择器，打开完整模型加载器。"
+  },
+  {
+    "en": "使用 LM Studio 的 Hugging Face 代理",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Route Hugging Face downloads through LM Studio’s proxy for improved reliability and compatibility.",
+    "n": 3,
+    "refZh": "通过 LM Studio 代理中转 Hugging Face 下载，提升可靠性与兼容性。"
+  },
+  {
+    "en": "Preset confirmation",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Display a confirmation dialog before saving new fields to the preset.",
+    "n": 3,
+    "refZh": "保存新字段到预设前显示确认对话框。"
+  },
+  {
+    "en": "Models Directory",
+    "n": 3,
+    "refZh": "模型目录"
+  },
+  {
+    "en": "Model downloads and indexing location",
+    "n": 3,
+    "refZh": "模型下载与索引位置"
+  },
+  {
+    "en": "C:\\Users\\BaQian\\.lmstudio\\models",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "App Info",
+    "n": 3,
+    "refZh": "应用信息"
+  },
+  {
+    "en": "Open app logs",
+    "n": 3,
+    "refZh": "打开应用日志"
+  },
+  {
+    "en": "Open",
+    "n": 3,
+    "refZh": "打开"
+  },
+  {
+    "en": "App home directory",
+    "n": 3,
+    "refZh": "应用主目录"
+  },
+  {
+    "en": "C:\\Users\\BaQian\\.lmstudio",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Report bug or send feedback",
+    "n": 3,
+    "refZh": "报告问题或发送反馈"
+  },
+  {
+    "en": "Open in browser ↗",
+    "n": 3,
+    "refZh": "在浏览器中打开 ↗"
+  },
+  {
+    "en": "Made by Element Labs Inc in New York",
+    "n": 3,
+    "refZh": "由 Element Labs Inc（纽约）打造"
+  },
+  {
+    "en": "Close settings",
+    "n": 3,
+    "refZh": null
+  },
+  {
+    "en": "Models directory options",
+    "n": 3,
+    "refZh": "模型目录选项"
+  },
+  {
+    "en": "Copy",
+    "n": 3,
+    "refZh": "复制"
+  },
+  {
+    "en": "Hello!",
+    "n": 3,
+    "refZh": "你好！"
+  },
+  {
+    "en": "This is LMmy",
+    "n": 3,
+    "refZh": null
+  }
+]

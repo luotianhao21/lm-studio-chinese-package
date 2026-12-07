@@ -1,0 +1,42 @@
+{
+  "ok": true,
+  "version": "0.4.30+2",
+  "generatedAt": "2026-12-07T14:49:28.771Z",
+  "errors": [],
+  "warnings": [
+    "chat:tokenCount/totalNotAvailable has no CJK: \"Token：{{current}}\"",
+    "chat:tokenCount/totalAvailable has no CJK: \"Token：{{current}}/{{total}}\"",
+    "chat:style/viewMode/markdown has no CJK: \"Markdown\"",
+    "chat:genInfo.tokensPerSecond has no CJK: \"{{tokensPerSecond}} Token/s\"",
+    "chat:genInfo.predictedTokensCount has no CJK: \"{{predictedTokensCount}} Token\"",
+    "config:llm.load.promptTemplate/title contains banned \"聊天模板\" (prefer 保留)",
+    "config:llm.load.contextLength/warning contains banned \"上下文长度值\" (prefer 上下文长度)",
+    "config:llm.load.llama.flashAttention/title has no CJK: \"Flash Attention\"",
+    "download:deeplink/confirmation/subtitle has no CJK: \"{{modelName}}\""
+  ],
+  "stats": {
+    "i18n": {
+      "total": 1443,
+      "missing": 0,
+      "empty": 0,
+      "placeholderBad": 0,
+      "banned": 2,
+      "english": 7
+    },
+    "hardcoded": {
+      "entries": 673,
+      "bad": 0
+    },
+    "dynamic": {
+      "present": true,
+      "added": {
+        "dynamic-i18n.js": "1fc077a6c6e60b5ddb3c8c33cb321c0a268f86dd913e1c1df73669cc7ff5ca34",
+        "dynamic-i18n.css": "b1d979dff77cab8cc129882c0f75ef1f0d8942102a70879bce447924b876f705"
+      },
+      "bridge": [
+        "main_window_preload.js",
+        "index.js"
+      ]
+    }
+  }
+}

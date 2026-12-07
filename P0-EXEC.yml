@@ -1,0 +1,75 @@
+version: 1
+summary: { total: 12, passed: 12, failed: 0 }
+checks:
+  - id: C1
+    assert: "目标安装与版本正确，6 个 renderer 目标文件存在"
+    run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
+    expect: "version=0.4.30+2; 6 files parsed"
+    measured: "version=0.4.30+2; 6 files parsed; ok=true"
+    result: pass
+  - id: C2
+    assert: "1443 个英文 i18n 键全部有中文，无缺失、无空值"
+    run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
+    expect: "total=1443; missing=0; empty=0"
+    measured: "total=1443; missing=0; empty=0"
+    result: pass
+  - id: C3
+    assert: "占位符与 JSX 标签与英文源逐条一致"
+    run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
+    expect: "placeholderBad=0"
+    measured: "placeholderBad=0"
+    result: pass
+  - id: C4
+    assert: "硬编码属性替换与精确片段全部命中且计数一致"
+    run: "node tools/apply.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\" --dry-run"
+    expect: "673 entries + 207 exacts; main_window 705 replacements; 0 mismatch"
+    measured: "673 entries + 207 exacts; main_window=705; downloads_window=10; gpu_window=15; 4092=285; 0 mismatch"
+    result: pass
+  - id: C5
+    assert: "补丁后 6 个 renderer JS 与 2 个 main 进程文件语法可解析，index 标记存在"
+    run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
+    expect: "no syntax errors; dynamic markers present"
+    measured: "6 renderer + 2 main parsed; errors=[]; index/bridge markers present"
+    result: pass
+  - id: C6
+    assert: "LM Studio 带补丁启动，模型服务器、设置 11 页签与主界面可采集且无崩溃"
+    run: "\"LM Studio.exe\" --remote-debugging-port=9223; node tools/settings-scan.mjs; node tools/deep-scan.mjs"
+    expect: "model server + 11 settings tabs + main screens scanned; app alive"
+    measured: "model server page/popover captured; settings tabs=11; 8 main screens; app alive; settings 01-09 无英文句子"
+    result: pass
+  - id: C7
+    assert: "卸载后 6 个 renderer 文件、index.html、2 个 main 文件与原始哈希一致，动态文件被删除"
+    run: "node tools/restore.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\" --clear-cache"
+    expect: "all restored hashes equal originals; dynamic files removed"
+    measured: "1454/6801/main_window/downloads_window/gpu_window/4092 restored; index.html, main_window_preload.js, main/index.js restored; dynamic-i18n.js/.css removed"
+    result: pass
+  - id: C8
+    assert: "版本不匹配时安装器拒绝写入"
+    run: "node tools/apply.mjs --app \"…\\version-test\" --pack \"…\\LMStudio-zh-CN-0.4.30\" --dry-run"
+    expect: "exit 1; no write; version mismatch error"
+    measured: "exit=1; 'LM Studio version 0.4.30+3 does not match pack 0.4.30+2'"
+    result: pass
+  - id: C9
+    assert: "动态翻译文件与 index/桥接标记已注入且可回滚"
+    run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
+    expect: "dynamic.present=true; index marker; dynamic-i18n.js/.css; bridge markers"
+    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=1fc077a6…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
+    result: pass
+  - id: C10
+    assert: "preload/main IPC 桥可绕过 file:// CORS 请求本地模型列表"
+    run: "CDP: typeof window.__zhTranslateBridge; GET http://127.0.0.1:1234/api/v1/models"
+    expect: "typeof=object; status 200"
+    measured: "typeof window.__zhTranslateBridge=object; GET /api/v1/models status=200 (models payload)"
+    result: pass
+  - id: C11
+    assert: "文档正文动态翻译可替换段落，关闭开关可恢复原文"
+    run: "CDP + local mock translator: open 概览; count [data-zh-done]; toggle off"
+    expect: ">0 translated blocks; 0 after off"
+    measured: "29 blocks translated with mock endpoint; after toggle off 0 blocks; cache/config persisted"
+    result: pass
+  - id: C12
+    assert: "无可用 LLM 时给出明确提示且不阻塞界面"
+    run: "Set endpoint 1234, model empty; reload; open 译 panel"
+    expect: "status mentions no loaded LLM; no crash; content stays English"
+    measured: "status='没有已加载的 LLM 模型，请先在模型服务器中加载一个对话模型'; no crash; 0 translated blocks"
+    result: pass

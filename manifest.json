@@ -1,0 +1,74 @@
+{
+  "packVersion": "1.0.0",
+  "appVersion": "0.4.30+2",
+  "generatedAt": "2026-12-07T14:37:03.319Z",
+  "app": "E:\\Program Index\\LM Studio",
+  "files": {
+    "1454.js": {
+      "originalSha256": "bf8d5e138180e1a83ae85d1a8bf986cd2481c5a4a1b391f70a3d0fa6b555ea14",
+      "patchedSha256": "33ea9728866478609d50a5054b99fcd0db20cce954b562573d34bd7f893d45b1",
+      "literalCount": 0
+    },
+    "6801.js": {
+      "originalSha256": "e280a1eb02c10a6e936d5bec27c71e66dd2fae9393094e1c3d9c8b2e73c28b7f",
+      "patchedSha256": "a12e214bfa98a705011348c738333a3cab915c436dddade4fbddc8cebe8eef5a",
+      "literalCount": 0
+    },
+    "main_window.js": {
+      "originalSha256": "04928ea166680e9f6c0c5440479d0126bc78786ad4e77513302bbf41105ed2f3",
+      "patchedSha256": "e07849d65fb66e156f409ef398959b583fd15c17819b9b3e93b7b313097f3d2c",
+      "literalCount": 705
+    },
+    "downloads_window.js": {
+      "originalSha256": "7a70667633e7f0df314a8049e3a1359f98f055fa32ee2fb919a5759b7adae94a",
+      "patchedSha256": "cf5ebbbc68baa7bcb55107e4c08846b15d62bd73f1376a9d0114396bf9e7a42c",
+      "literalCount": 10
+    },
+    "gpu_window.js": {
+      "originalSha256": "2b42305b442cdb6d6f53b56a5893dd05ce532e07b661b4c81b2f5dca940c784d",
+      "patchedSha256": "3b5ae86c4aefcc318a011df40a00153dbaf23cff1616c12b985be54ffa7c20ef",
+      "literalCount": 15
+    },
+    "4092.js": {
+      "originalSha256": "918c55395d46eda208dd9d0d3c151a90d91fc25d665d2249a52cca27739086de",
+      "patchedSha256": "1f55f986c70b233aadb0a85624d23c1c681c7b64915f99809318b02c80ed9b29",
+      "literalCount": 285
+    }
+  },
+  "i18n": {
+    "chat": 202,
+    "config": 543,
+    "developer": 141,
+    "discover": 26,
+    "download": 35,
+    "models": 111,
+    "onboarding": 22,
+    "settings": 183,
+    "shared": 186,
+    "sidebar": 7
+  },
+  "hardcoded": {
+    "entries": 673,
+    "exacts": 207
+  },
+  "dynamic": {
+    "indexHtml": {
+      "originalSha256": "daa9ccfac2efcc41348d9cdce19fe86bbb80956e8abf9d1db72b3ece4571e4b9",
+      "patchedSha256": "1ddcd153ce7d44b623f97d4b8ea0dd27716de2ef112f1984ee30318e9b86f246"
+    },
+    "addedFiles": {
+      "dynamic-i18n.js": "1fc077a6c6e60b5ddb3c8c33cb321c0a268f86dd913e1c1df73669cc7ff5ca34",
+      "dynamic-i18n.css": "b1d979dff77cab8cc129882c0f75ef1f0d8942102a70879bce447924b876f705"
+    },
+    "bridge": {
+      "main_window_preload.js": {
+        "originalSha256": "6dd09ba1027bea28d490d20840cdd2ece19859f27fc03b0903ad4ae978a01246",
+        "patchedSha256": "fb06752e19d2f99e0a4503ec175e80fee071298d7aeebbc3b1aa2a37f5eacf0a"
+      },
+      "index.js": {
+        "originalSha256": "9daa2331f80293a49b9beb5f13808a8749bbd3ca6ae9d9d6f8fe88a99a31077c",
+        "patchedSha256": "17eeeac729f574208fc4c6bd882f8c9dd67d7f9a216afa5780e296a85c475697"
+      }
+    }
+  }
+}

@@ -1,0 +1,2101 @@
+[
+  {
+    "t": "LM Link",
+    "n": 19,
+    "screens": [
+      "chat-empty",
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library",
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "LM Studio",
+    "n": 19,
+    "screens": [
+      "chat-empty",
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library",
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text",
+      "alt"
+    ]
+  },
+  {
+    "t": "Ctrl + ⇧ + H",
+    "n": 11,
+    "screens": [
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Ctrl + ⇧ + R",
+    "n": 11,
+    "screens": [
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "GGUF",
+    "n": 11,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library",
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "80.21 MB",
+    "n": 9,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library"
+    ],
+    "kinds": [
+      "text",
+      "title"
+    ]
+  },
+  {
+    "t": "Alt",
+    "n": 9,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Ctrl +",
+    "n": 9,
+    "screens": [
+      "chat-empty",
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations",
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Nomic Embed Text v1.5",
+    "n": 9,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "nomic-ai",
+    "n": 9,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library"
+    ],
+    "kinds": [
+      "text",
+      "title"
+    ]
+  },
+  {
+    "t": "nomic-bert",
+    "n": 9,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-server",
+      "developer-lm-link",
+      "developer-docs",
+      "library"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "End-to-end encrypted. Works for local devices, LLM rigs, or cloud VMs.",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Finding best options...",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "gemma-4-e4b",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "gemma4",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma4, effective 4B version. Supports image input, reasoning, and tool calling.",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "google",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Illustration of multiple devices connected",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "alt"
+    ]
+  },
+  {
+    "t": "Introducing LM Link.",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Learn how it works",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "lmmy",
+    "n": 7,
+    "screens": [
+      "chat-model-loader",
+      "settings-general",
+      "settings-appearance",
+      "settings-developer",
+      "settings-chat",
+      "settings-model-defaults",
+      "settings-integrations"
+    ],
+    "kinds": [
+      "alt"
+    ]
+  },
+  {
+    "t": "Load models on remote machines and use them as if they are local.",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Login & Enable LM Link",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Two lmmys talking through a cup phone",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "alt"
+    ]
+  },
+  {
+    "t": "Use your local models, remotely.",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Why do I need to log in?",
+    "n": 7,
+    "screens": [
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account",
+      "developer-lm-link",
+      "developer-docs"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Integrations",
+    "n": 6,
+    "screens": [
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Tools you allow to run without confirmation will appear here",
+    "n": 6,
+    "screens": [
+      "settings-integrations",
+      "settings-lm-link",
+      "settings-system",
+      "settings-runtime",
+      "settings-hardware",
+      "settings-account"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ", and",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": Gated DeltaNet is paired with Qwen Sparse Attention for faster inference and a drastically reduced cache footprint in long-sequence scenarios.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": image understanding complements stronger long-horizon agentic work, including coding for visual and creative deliverables such as frontend development, 3D modeling, and game development.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": natively supports up to 1,048,576 tokens.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": tasks take fewer interaction rounds, and thinking is more concise at every effort level.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": the language model has 35B parameters with 3B activated, plus a 20B n-gram embedding and 2B MTP. N-gram embeddings improve model quality without extra compute or accelerator memory overhead.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": ": thinking is enabled by default, with",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "C:\\Users\\BaQian\\.lmstudio\\models",
+    "n": 2,
+    "screens": [
+      "settings-general",
+      "library"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Clear search results",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Controls the log level of supported runtime engines. Applies after loading or reloading a model.",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Copy code",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Developer mode",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Developer Mode",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Display CPU/RAM usage in the app sidebar footer",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Efficient Sparse Scaling",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Ensure at most 1 model is loaded via JIT at any given time (unloads previous model)",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Experimental Settings",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Flexible Thinking Control",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Flint",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Flint by RecursiveSI is a 39.8B Mixture-of-Experts model for coding agents, with approximately 2.5B active parameters per token, reasoning, multi-turn tool use, and a 262K-token context window.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Highlights",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Hybrid Attention",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Improved Token Efficiency",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Info (default)",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Inkling 2 Mini",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Inkling 2 Mini is an open-weight multimodal mixture-of-experts model with 26.4B total parameters, 3.4B active parameters, and up to 1M context.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "JIT models auto-evict",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Llama.cpp Engine Log Level",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "llm",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Long Context",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "MLX",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Model thumbnail",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "alt"
+    ]
+  },
+  {
+    "t": "OFF",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "ON",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "On-Demand Loading and Model TTL",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Open Staff Pick page for qwen/qwen4-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "qwen/qwen4-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen3.5-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen3.5-9b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen3.6-27b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen3.6-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Qwen3.8 27B",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen3.8-27b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Qwen4 35B A3B",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Qwen4 35B A3B is an open vision-language model from the Qwen4 series.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Qwen4-35B-A3B is an open vision-language model for coding and long-horizon agentic tasks, with adjustable reasoning, tool use, and a native 1M-token context window.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "qwen4exp",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "README",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "reasoning-effort levels. Reasoning from previous messages is preserved by default.",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Refresh staff picks",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Runtime Settings",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Show details for qwen3.5-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Show details for qwen3.5-9b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Show details for qwen3.6-27b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Show details for qwen3.6-35b-a3b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Show details for qwen3.8-27b",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Show Resource Consumption Widget",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Shows advanced controls and settings.",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "State-of-the-art laptop size model capable of reasoning, tools calling, and image understanding",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Supported for Llama.cpp. Uses the new integration architecture to enable more frequent engine updates.",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "This model is from a verified author",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "title"
+    ]
+  },
+  {
+    "t": "Update channel for engine and other runtime updates",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Use LM Studio Engine Protocol",
+    "n": 2,
+    "screens": [
+      "settings-developer",
+      "settings-chat"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Vision and Agentic Capabilities",
+    "n": 2,
+    "screens": [
+      "model-search",
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "[INFO]",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "/api/v1/chat",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "/api/v1/models",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "/api/v1/models/download",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "/api/v1/models/download/status/:job_id",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "/api/v1/models/load",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "0.4.30 (Build 2)",
+    "n": 1,
+    "screens": [
+      "settings-general"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Always allows loading, even if it may cause instability or crashes.",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Anthropic-compatible",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Auto-latch onto generating message",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Block",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Bonsai 27B",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Bonsai is a 27B model, but takes only about 4GB. Capable of reasoning, coding, vision, and tool use.",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Bubble",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Bypass Memory Load Warnings",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Bypass system checks to force-load models even when resources are insufficient.",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "C:\\Users\\BaQian\\.lmstudio",
+    "n": 1,
+    "screens": [
+      "settings-general"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Chat Completions",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Chat messages style",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Chat Style",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Chat with a model",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Completions (Legacy)",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Copy",
+    "n": 1,
+    "screens": [
+      "settings-general"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Custom value",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Decisions",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Decisions (System One)",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Default Context Length",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Dense 27B Qwen 3.6 prioritizes stability and real-world utility, offering developers a more intuitive, responsive, and genuinely productive coding experience.",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Download a model",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Embeddings",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Font Weight",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 12B",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 12B optimized with Quantized Aware Training",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 12B QAT",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 26B A4B optimized with Quantization-Aware Training (QAT)",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 26B A4B QAT",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 31B optimized with Quantization-Aware Training (QAT)",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Gemma 4 31B QAT",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "GET",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Get download status",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Image Input",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Last message only",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "List Models",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "List your models",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "LLMs",
+    "n": 1,
+    "screens": [
+      "library"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "LM Link Sidebar Button Popover",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "LM Studio API",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Lmmy choosing",
+    "n": 1,
+    "screens": [
+      "library"
+    ],
+    "kinds": [
+      "alt"
+    ]
+  },
+  {
+    "t": "Load a model",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Load Anyway",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Load Model",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Markdown",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "mcp.json",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Messages",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Model Loading Guardrails",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Model maximum",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Muse Glimmer",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Muse Glimmer is a new 30B open-source model from Meta that excels in agentic tasks. Apache 2.0",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Nemotron 3 Nano Omni",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Nemotron Nano V3 Omni is a multi-modal large language model designed to integrate image, and text understanding, enabling various workflows such as Q&A, summarization, and document intelligence",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Never exceed",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "No restriction (not recommended)",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Normal",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Only loads when manually confirmed with Alt/Option.",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "OpenAI-compatible",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text",
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Overview",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "POST",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "px",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Qwen3.6 27B",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Requires holding Alt/Option",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Reset all",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Reset onboarding dialogs",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Reset to default",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "aria-label"
+    ]
+  },
+  {
+    "t": "Resize images such that the longest edge is no larger than the value above. Proportions are maintained.",
+    "n": 1,
+    "screens": [
+      "settings-model-defaults"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Responses",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "REST API",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "REST API v0",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "REST API v1",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Scroll message to top on send",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Server stopped.",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Show Gen Info",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Show reasoning block vignette",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Show tab strip scrollbar",
+    "n": 1,
+    "screens": [
+      "settings-appearance"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Stateful Chats",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Streaming events",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Structured Output",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "The new Gemma 4 12B Unified reasoning model with image support",
+    "n": 1,
+    "screens": [
+      "downloads"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Tools and Function Calling",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  },
+  {
+    "t": "Unload a model",
+    "n": 1,
+    "screens": [
+      "developer-server"
+    ],
+    "kinds": [
+      "text"
+    ]
+  }
+]
