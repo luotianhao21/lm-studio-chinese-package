@@ -1,7 +1,7 @@
 {
   "ok": true,
   "version": "0.4.30+2",
-  "generatedAt": "2026-12-07T22:32:48.582Z",
+  "generatedAt": "2026-12-07T22:35:27.702Z",
   "errors": [],
   "warnings": [
     "chat:tokenCount/totalNotAvailable has no CJK: \"Token：{{current}}\"",
@@ -30,7 +30,7 @@
     "dynamic": {
       "present": true,
       "added": {
-        "dynamic-i18n.js": "c418590970a692f70cc814546eb133a47b7a183794a61025d89c2954bc284d3b",
+        "dynamic-i18n.js": "7707ac16cc7e18b6173d729eb0496f51772883d427d8140b1b99d6093873e4be",
         "dynamic-i18n.css": "b1d979dff77cab8cc129882c0f75ef1f0d8942102a70879bce447924b876f705"
       },
       "bridge": [

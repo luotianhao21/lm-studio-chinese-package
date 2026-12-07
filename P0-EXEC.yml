@@ -53,7 +53,7 @@ checks:
     assert: "动态翻译文件与 index/桥接标记已注入且可回滚"
     run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
     expect: "dynamic.present=true; index marker; dynamic-i18n.js/.css; bridge markers"
-    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=c4185909…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
+    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=7707ac16…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
     result: pass
   - id: C10
     assert: "preload/main IPC 桥可绕过 file:// CORS 请求本地模型列表"
