@@ -300,25 +300,57 @@
     const model = await resolveModel();
     const headers = { 'Content-Type': 'application/json' };
     if (cfg.apiKey) headers.Authorization = `Bearer ${cfg.apiKey}`;
-    const body = JSON.stringify({
-      model,
-      messages: [
-        { role: 'system', content: 'You translate English software UI and documentation into Simplified Chinese. Output JSON only.' },
-        { role: 'user', content: promptFor(items) },
-      ],
-      temperature: 0,
-      max_tokens: Math.min(4096, 800 + items.reduce((n, x) => n + x.text.length, 0)),
-      stream: false,
-    });
+    const maxTokens = Math.min(4096, 800 + items.reduce((n, x) => n + x.text.length, 0));
+    const systemPrompt = 'You translate English software UI and documentation into Simplified Chinese. Output JSON only.';
+    const userPrompt = promptFor(items);
+    // LM Studio native REST v1 uses input/system_prompt/max_output_tokens;
+    // OpenAI-compatible endpoints use messages/max_tokens.
+    const nativeV1 = /\/api\/v1\/chat(?:\?|$)/.test(cfg.endpoint);
+    const body = JSON.stringify(nativeV1
+      ? {
+          model,
+          input: userPrompt,
+          system_prompt: systemPrompt,
+          temperature: 0,
+          max_output_tokens: maxTokens,
+          stream: false,
+        }
+      : {
+          model,
+          messages: [
+            { role: 'system', content: systemPrompt },
+            { role: 'user', content: userPrompt },
+          ],
+          temperature: 0,
+          max_tokens: maxTokens,
+          stream: false,
+        });
     const res = await bridgeRequest({ url: cfg.endpoint, method: 'POST', headers, body, allowExternal: cfg.backend === 'openai' });
-    if (!res.ok) throw new Error(`翻译请求失败 (${res.status})`);
+    if (!res.ok) {
+      let detail = '';
+      try {
+        const e = JSON.parse(res.body);
+        detail = e?.error?.message || e?.message || '';
+        if (!detail && e?.error?.param) detail = e.error.param;
+      } catch { /* ignore */ }
+      throw new Error(`翻译请求失败 (${res.status})${detail ? ': ' + detail : ''}`);
+    }
     let parsed;
     try { parsed = JSON.parse(res.body); } catch { throw new Error('翻译响应不是 JSON'); }
-    const content = parsed?.choices?.[0]?.message?.content
-      ?? parsed?.choices?.[0]?.text
-      ?? parsed?.output
-      ?? parsed?.content
-      ?? '';
+    let content = '';
+    if (Array.isArray(parsed?.output)) {
+      content = parsed.output
+        .filter((x) => x && (x.type === 'message' || typeof x.content === 'string'))
+        .map((x) => (typeof x.content === 'string' ? x.content : ''))
+        .join('\n');
+    } else if (typeof parsed?.output === 'string') {
+      content = parsed.output;
+    } else {
+      content = parsed?.choices?.[0]?.message?.content
+        ?? parsed?.choices?.[0]?.text
+        ?? parsed?.content
+        ?? '';
+    }
     const out = parseJsonItems(content);
     if (!out.length) throw new Error('翻译结果为空');
     for (const item of out) {

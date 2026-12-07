@@ -1,7 +1,7 @@
 {
-  "packVersion": "1.0.0",
+  "packVersion": "1.0.1",
   "appVersion": "0.4.30+2",
-  "generatedAt": "2026-12-07T14:37:03.319Z",
+  "generatedAt": "2026-12-07T22:21:04.988Z",
   "app": "E:\\Program Index\\LM Studio",
   "files": {
     "1454.js": {
@@ -57,7 +57,7 @@
       "patchedSha256": "1ddcd153ce7d44b623f97d4b8ea0dd27716de2ef112f1984ee30318e9b86f246"
     },
     "addedFiles": {
-      "dynamic-i18n.js": "1fc077a6c6e60b5ddb3c8c33cb321c0a268f86dd913e1c1df73669cc7ff5ca34",
+      "dynamic-i18n.js": "3ec5e955fcdf16c387fe9660a5aa78f496fba75e2413e20312c0d0220477e476",
       "dynamic-i18n.css": "b1d979dff77cab8cc129882c0f75ef1f0d8942102a70879bce447924b876f705"
     },
     "bridge": {

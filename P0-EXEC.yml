@@ -1,5 +1,5 @@
 version: 1
-summary: { total: 12, passed: 12, failed: 0 }
+summary: { total: 13, passed: 13, failed: 0 }
 checks:
   - id: C1
     assert: "目标安装与版本正确，6 个 renderer 目标文件存在"
@@ -53,7 +53,7 @@ checks:
     assert: "动态翻译文件与 index/桥接标记已注入且可回滚"
     run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
     expect: "dynamic.present=true; index marker; dynamic-i18n.js/.css; bridge markers"
-    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=1fc077a6…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
+    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=3ec5e955…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
     result: pass
   - id: C10
     assert: "preload/main IPC 桥可绕过 file:// CORS 请求本地模型列表"
@@ -63,13 +63,19 @@ checks:
     result: pass
   - id: C11
     assert: "文档正文动态翻译可替换段落，关闭开关可恢复原文"
-    run: "CDP + local mock translator: open 概览; count [data-zh-done]; toggle off"
+    run: "CDP + native lmstudio/llama-3.2-3b-instruct: open 概览; count [data-zh-done]; toggle off"
     expect: ">0 translated blocks; 0 after off"
-    measured: "29 blocks translated with mock endpoint; after toggle off 0 blocks; cache/config persisted"
+    measured: "24 blocks queued; 22 [data-zh-done] via native /api/v1/chat with llama-3.2-3b-instruct; after toggle off 0 blocks; no invalid_union"
     result: pass
   - id: C12
     assert: "无可用 LLM 时给出明确提示且不阻塞界面"
     run: "Set endpoint 1234, model empty; reload; open 译 panel"
     expect: "status mentions no loaded LLM; no crash; content stays English"
     measured: "status='没有已加载的 LLM 模型，请先在模型服务器中加载一个对话模型'; no crash; 0 translated blocks"
+    result: pass
+  - id: C13
+    assert: "LM Studio 原生 /api/v1/chat 使用 input/system_prompt/max_output_tokens 并解析 output[] 响应"
+    run: "POST http://127.0.0.1:1234/api/v1/chat with {model,input,system_prompt,temperature,max_output_tokens,stream}"
+    expect: "HTTP 200; output[0].type='message'; no invalid_union/'input' is required"
+    measured: "HTTP 200; model_instance_id=llama-3.2-3b-instruct; output[0].type=message; content JSON parsed; 24 blocks queued, 22 applied; no 400 invalid_union"
     result: pass

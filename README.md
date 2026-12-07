@@ -1,8 +1,10 @@
 # LM Studio 简体中文完整汉化包
 
-> GitHub: [luotianhao21/lm-studio-chinese-package](https://github.com/luotianhao21/lm-studio-chinese-package) · Release: [v1.0.0](https://github.com/luotianhao21/lm-studio-chinese-package/releases/tag/v1.0.0)
+> GitHub: [luotianhao21/lm-studio-chinese-package](https://github.com/luotianhao21/lm-studio-chinese-package) · Release: [v1.0.1](https://github.com/luotianhao21/lm-studio-chinese-package/releases/tag/v1.0.1)
 
-版本 **1.0.0** · 适用 **LM Studio 0.4.30+2** · 生成时间 2026-12-07
+版本 **1.0.1** · 适用 **LM Studio 0.4.30+2** · 生成时间 2026-12-07
+
+> v1.0.1：修复动态翻译调用 LM Studio 原生 `/api/v1/chat` 时的请求格式——使用 `input` / `system_prompt` / `max_output_tokens`，并解析 `output[]` 响应；OpenAI 兼容端点仍使用 `messages`。
 
 ## 这是什么
 
@@ -18,7 +20,7 @@
 - 静态：1443/1443 键有中文；0 缺失；0 空值；0 占位符/标签不匹配；6 个目标 JS 文件语法解析通过。
 - 硬编码：673 条属性级替换 + 207 条精确片段替换；主窗口 705 处、下载窗口 10 处、GPU 窗口 15 处、设置分包 `4092.js` 285 处字面量替换；0 条计数不符。
 - 运行时：以 `--remote-debugging-port=9223` 启动，CDP 扫描模型服务器页、设置 11 页签、文档/模型/扩展页并截图；应用正常启动，无补丁导致的 JS 报错。
-- 动态翻译：IPC 桥接可用；用本地 mock 翻译端点验证文档正文 29 段替换、关闭后恢复 0 段；无 LLM 时显示明确提示。
+- 动态翻译：IPC 桥接可用；真实 `llama-3.2-3b-instruct` 走原生 `/api/v1/chat`，24 段入队、22 段替换，关闭后恢复 0 段；无 LLM 时显示明确提示。
 - 回滚：卸载后 6 个 renderer 文件 + `index.html` + 2 个 main 进程文件 SHA-256 与原始逐字节一致；动态新增文件被删除。
 - 版本门禁：把版本改为 `0.4.30+3` 后安装器拒绝写入（exit 1）。
 
