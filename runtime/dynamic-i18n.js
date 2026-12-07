@@ -333,6 +333,9 @@
         detail = e?.error?.message || e?.message || '';
         if (!detail && e?.error?.param) detail = e.error.param;
       } catch { /* ignore */ }
+      if (/Failed to load model|Engine protocol startup was aborted/i.test(detail)) {
+        throw new Error('模型加载被中止：请在模型服务器确认模型已完成加载（必要时降低 GPU 卸载/上下文）后重试');
+      }
       throw new Error(`翻译请求失败 (${res.status})${detail ? ': ' + detail : ''}`);
     }
     let parsed;
@@ -353,6 +356,7 @@
     }
     const out = parseJsonItems(content);
     if (!out.length) throw new Error('翻译结果为空');
+    let applied = 0;
     for (const item of out) {
       const idx = Number(item.id);
       const b = batch[idx];
@@ -366,8 +370,10 @@
         b.el.setAttribute('data-zh-original', encodeURIComponent(b.el.innerHTML));
         renderBlock(b.el, item.zh, b.nodes);
         cacheSet(b.text, item.zh);
+        applied++;
       } catch { /* ignore */ }
     }
+    return applied;
   }
 
   async function run(manual = false) {
@@ -385,8 +391,8 @@
     for (let i = 0; i < blocks.length; i += size) {
       const batch = blocks.slice(i, i + size);
       try {
-        await translateBatch(batch);
-        done += batch.length;
+        const applied = await translateBatch(batch);
+        done += applied;
       } catch (e) {
         failed += batch.length;
         lastError = String(e && e.message || e);
