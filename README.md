@@ -24,6 +24,26 @@
 
 **未验证**：真实 LLM 的译文质量（取决于所加载模型）；其他 LM Studio 版本、其他 Windows 版本、代码签名/分发合规性；本包不是 LM Studio 官方产物。
 
+## 效果对比
+
+### 开发者文档：翻译前 / 翻译后
+
+| 翻译前 | 翻译后 |
+|---|---|
+| ![开发者文档翻译前](docs/screenshots/docs-before.png) | ![开发者文档翻译后](docs/screenshots/docs-after.png) |
+
+### 模型搜索：翻译前 / 翻译后
+
+| 翻译前 | 翻译后 |
+|---|---|
+| ![模型搜索翻译前](docs/screenshots/model-search-before.png) | ![模型搜索翻译后](docs/screenshots/model-search-after.png) |
+
+### 设置页
+
+![设置页中文效果](docs/screenshots/settings-general-zh.png)
+
+> 截图中的动态翻译后端为 OpenAI 兼容端点（`deepseek-flash`），仅用于演示；默认后端是本机 LM Studio，加载任意对话模型即可，无需外部 API。
+
 ## 安装
 
 1. **完全退出 LM Studio**（包括托盘图标；任务管理器里不应有 `LM Studio.exe`）。
