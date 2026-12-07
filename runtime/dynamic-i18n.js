@@ -529,7 +529,39 @@
     ['Context and Offload', '上下文与卸载'],
     ['Advanced', '高级'],
     ['Idle TTL', '空闲 TTL'],
+    ['Model Parameters', '模型参数'],
+    ['Preset', '预设'],
+    ['Select a preset...', '选择一个预设…'],
+    ['Save preset as...', '另存为预设…'],
+    ['System Prompt', '系统提示词'],
+    ['Custom Fields', '自定义字段'],
+    ['Reasoning Effort', '推理力度'],
+    ['Enable Thinking', '启用思考'],
+    ['Preserve Thinking', '保留思考'],
+    ['Reasoning', '推理'],
+    ['Sampling', '采样'],
+    ['Install', '安装'],
+    ['Filter plugins...', '筛选插件…'],
+    ['Send a message to the model...', '向模型发送消息…'],
+    ['Toggle integration on to show options', '开启集成后显示选项'],
+    ['Controls how much reasoning the model should perform.', '控制模型应投入多少推理。'],
+    ['Controls whether the model will think before replying. Turned off automatically when Reasoning Effort is Off.', '控制模型回复前是否思考；推理力度为“关闭”时会自动禁用。'],
+    ['Preserves reasoning content in prior assistant turns.', '保留此前助手轮次中的推理内容。'],
   ]);
+
+  const PLACEHOLDERS = new Map([
+    ['Send a message to the model...', '向模型发送消息…'],
+    ['Filter plugins...', '筛选插件…'],
+  ]);
+
+  function translatePlaceholders() {
+    for (const el of document.querySelectorAll('textarea[placeholder],input[placeholder]')) {
+      if (el.closest('#zh-dyn-root')) continue;
+      const value = el.getAttribute('placeholder');
+      const zh = PLACEHOLDERS.get(value);
+      if (zh) el.setAttribute('placeholder', zh);
+    }
+  }
 
   function translateFixedLabels() {
     if (!document.body) return;
@@ -543,6 +575,10 @@
       if (!text || /[\u4e00-\u9fff]/.test(text)) continue;
       let zh = FIXED_LABELS.get(text);
       if (!zh) {
+        const thought = text.match(/^Thought for (.+) seconds$/);
+        if (thought) zh = '思考了 ' + thought[1] + ' 秒';
+      }
+      if (!zh) {
         const m = text.match(/^(LOADING|PROCESSING PROMPT|UNLOADING)(\b.*)?$/);
         if (m) zh = ({ LOADING: '加载中', 'PROCESSING PROMPT': '处理提示词中', UNLOADING: '卸载中' })[m[1]] + (m[2] || '');
       }
@@ -555,6 +591,7 @@
     buildUi();
     if (!cfg.enabled) { setStatus('已关闭', ''); return; }
     translateFixedLabels();
+    translatePlaceholders();
     observer = new MutationObserver((mutations) => {
       if (!cfg.enabled) return;
       const own = (node) => {
@@ -565,6 +602,7 @@
       const relevant = mutations.some((m) => !own(m.target) && !own(m.target.parentElement));
       if (!relevant) return;
       translateFixedLabels();
+      translatePlaceholders();
       clearTimeout(scanTimer);
       scanTimer = setTimeout(() => schedule(), 800);
     });
