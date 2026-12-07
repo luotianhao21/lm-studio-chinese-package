@@ -22,8 +22,8 @@ checks:
   - id: C4
     assert: "硬编码属性替换与精确片段全部命中且计数一致"
     run: "node tools/apply.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\" --dry-run"
-    expect: "673 entries + 207 exacts; main_window 705 replacements; 0 mismatch"
-    measured: "673 entries + 207 exacts; main_window=705; downloads_window=10; gpu_window=15; 4092=285; 0 mismatch"
+    expect: "673 entries + 232 exacts; main_window 733 replacements; 0 mismatch"
+    measured: "673 entries + 232 exacts; main_window=733; downloads_window=10; gpu_window=15; 4092=285; total 1043; 0 mismatch"
     result: pass
   - id: C5
     assert: "补丁后 6 个 renderer JS 与 2 个 main 进程文件语法可解析，index 标记存在"
@@ -53,7 +53,7 @@ checks:
     assert: "动态翻译文件与 index/桥接标记已注入且可回滚"
     run: "node tools/verify.mjs --app \"E:\\Program Index\\LM Studio\" --pack \"E:\\Program Index\\LMStudio-zh-CN-0.4.30\""
     expect: "dynamic.present=true; index marker; dynamic-i18n.js/.css; bridge markers"
-    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=3ec5e955…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
+    measured: "dynamic.present=true; indexHtml patched; dynamic-i18n.js=c4185909…, .css=b1d979df…; bridge=main_window_preload.js,index.js; markers present; panel childList mutations over 3s = 0"
     result: pass
   - id: C10
     assert: "preload/main IPC 桥可绕过 file:// CORS 请求本地模型列表"

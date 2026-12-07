@@ -507,9 +507,43 @@
     renderPanel();
   }
 
+  const FIXED_LABELS = new Map([
+    ['Info', '信息'],
+    ['Load', '加载'],
+    ['Inference', '推理'],
+    ['READY', '就绪'],
+    ['LOADING', '加载中'],
+    ['Tool use', '工具调用'],
+    ['RELOAD NEEDED', '需要重新加载'],
+    ['Context and Offload', '上下文与卸载'],
+    ['Advanced', '高级'],
+    ['Idle TTL', '空闲 TTL'],
+  ]);
+
+  function translateFixedLabels() {
+    if (!document.body) return;
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    let node;
+    while ((node = walker.nextNode())) {
+      const parent = node.parentElement;
+      if (!parent || parent.closest('#zh-dyn-root,pre,code,textarea,select,[contenteditable]')) continue;
+      const raw = node.nodeValue || '';
+      const text = raw.trim();
+      if (!text || /[\u4e00-\u9fff]/.test(text)) continue;
+      let zh = FIXED_LABELS.get(text);
+      if (!zh) {
+        const m = text.match(/^(LOADING|PROCESSING PROMPT|UNLOADING)(\b.*)?$/);
+        if (m) zh = ({ LOADING: '加载中', 'PROCESSING PROMPT': '处理提示词中', UNLOADING: '卸载中' })[m[1]] + (m[2] || '');
+      }
+      if (!zh) continue;
+      node.nodeValue = raw.replace(text, zh);
+    }
+  }
+
   function start() {
     buildUi();
     if (!cfg.enabled) { setStatus('已关闭', ''); return; }
+    translateFixedLabels();
     observer = new MutationObserver((mutations) => {
       if (!cfg.enabled) return;
       const own = (node) => {
@@ -519,6 +553,7 @@
       };
       const relevant = mutations.some((m) => !own(m.target) && !own(m.target.parentElement));
       if (!relevant) return;
+      translateFixedLabels();
       clearTimeout(scanTimer);
       scanTimer = setTimeout(() => schedule(), 800);
     });

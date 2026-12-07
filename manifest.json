@@ -1,7 +1,7 @@
 {
   "packVersion": "1.0.1",
   "appVersion": "0.4.30+2",
-  "generatedAt": "2026-12-07T22:21:04.988Z",
+  "generatedAt": "2026-12-07T22:31:21.429Z",
   "app": "E:\\Program Index\\LM Studio",
   "files": {
     "1454.js": {
@@ -16,8 +16,8 @@
     },
     "main_window.js": {
       "originalSha256": "04928ea166680e9f6c0c5440479d0126bc78786ad4e77513302bbf41105ed2f3",
-      "patchedSha256": "e07849d65fb66e156f409ef398959b583fd15c17819b9b3e93b7b313097f3d2c",
-      "literalCount": 705
+      "patchedSha256": "c55da55bd08896243c163edb29def8b0a60122d0f6222165944f4f405c028196",
+      "literalCount": 733
     },
     "downloads_window.js": {
       "originalSha256": "7a70667633e7f0df314a8049e3a1359f98f055fa32ee2fb919a5759b7adae94a",
@@ -49,7 +49,7 @@
   },
   "hardcoded": {
     "entries": 673,
-    "exacts": 207
+    "exacts": 232
   },
   "dynamic": {
     "indexHtml": {
@@ -57,7 +57,7 @@
       "patchedSha256": "1ddcd153ce7d44b623f97d4b8ea0dd27716de2ef112f1984ee30318e9b86f246"
     },
     "addedFiles": {
-      "dynamic-i18n.js": "3ec5e955fcdf16c387fe9660a5aa78f496fba75e2413e20312c0d0220477e476",
+      "dynamic-i18n.js": "c418590970a692f70cc814546eb133a47b7a183794a61025d89c2954bc284d3b",
       "dynamic-i18n.css": "b1d979dff77cab8cc129882c0f75ef1f0d8942102a70879bce447924b876f705"
     },
     "bridge": {
